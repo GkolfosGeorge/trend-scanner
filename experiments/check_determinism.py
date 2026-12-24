@@ -18,6 +18,10 @@ def table_hashes() -> dict:
     members = data.member_mask(data.load_membership(), prices["Close"].index, prices["Close"].columns)
     tables = {**build_panel(prices, members).fields, **strategy_features(prices),
               **{f"price_{k}": v for k, v in prices.items()}, "members": members}
+    return hash_tables(tables)
+
+
+def hash_tables(tables: dict) -> dict:
     return {name: hashlib.sha256(np.ascontiguousarray(t.to_numpy(dtype=float)).tobytes()).hexdigest()[:16]
             for name, t in sorted(tables.items())}
 

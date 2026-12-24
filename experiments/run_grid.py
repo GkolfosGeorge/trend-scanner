@@ -13,6 +13,7 @@ import json
 import subprocess
 
 from config_locked import COMBOS
+from experiments.check_determinism import hash_tables
 from trend import data
 from trend.engine import run_backtest
 from trend.panel import build_panel
@@ -49,6 +50,12 @@ def main():
     feats = strategy_features(prices)
     spy = data.load_index("SPY")["Close"]
     commit = git("rev-parse", "HEAD").strip()
+
+    # record what the runs actually read, to compare with check_determinism
+    hashes = hash_tables({**panel.fields, **feats,
+                          **{f"price_{k}": v for k, v in prices.items()}, "members": members})
+    RUNS.mkdir(parents=True, exist_ok=True)
+    (RUNS / "input_hashes.txt").write_text("".join(f"{k} {v}\n" for k, v in hashes.items()))
 
     for cid, (selection, exit_method) in COMBOS.items():
         out = RUNS / cid
