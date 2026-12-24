@@ -95,6 +95,21 @@ class MarketStateConfig:
 
 
 @dataclass(frozen=True)
+class ForwardConfig:
+    """
+    Daily report and paper trading (Phase 4). The "calm market" hypothesis was found
+    after seeing the 2015-2025 results; it is fixed here BEFORE any forward day, and
+    is only reported: it never changes a paper trade.
+    """
+    selection: str = "S1"             # t02, the combination of the 2025 test fold
+    exit_method: str = "X2"
+    vol_window: int = 60
+    calm_below: float = 0.12          # annualised SPY volatility
+    top_scores: int = 15
+    history_years: int = 3
+
+
+@dataclass(frozen=True)
 class Config:
     score: ScoreConfig = field(default_factory=ScoreConfig)
     universe: UniverseConfig = field(default_factory=UniverseConfig)
@@ -102,6 +117,7 @@ class Config:
     exits: ExitConfig = field(default_factory=ExitConfig)
     portfolio: PortfolioConfig = field(default_factory=PortfolioConfig)
     market: MarketStateConfig = field(default_factory=MarketStateConfig)
+    forward: ForwardConfig = field(default_factory=ForwardConfig)
 
 
 CONFIG = Config()

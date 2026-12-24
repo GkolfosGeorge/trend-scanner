@@ -1,0 +1,78 @@
+diff --git a/.github/workflows/mega_cap_alert.yml b/.github/workflows/mega_cap_alert.yml
+index a3901a3..3322581 100644
+--- a/.github/workflows/mega_cap_alert.yml
++++ b/.github/workflows/mega_cap_alert.yml
+@@ -56,8 +56,29 @@ jobs:
+         continue-on-error: true
+         run: npm install -g @anthropic-ai/claude-code
+ 
++      # Trend ("hype") sections of the same mail. Own checkout and own venv, so its
++      # pinned packages never touch the MR environment. Any failure here only
++      # leaves a "not available" line in the mail.
++      - name: Check out trend scanner
++        continue-on-error: true
++        uses: actions/checkout@v5
++        with:
++          repository: GkolfosGeorge/trend-scanner
++          ref: phase-4-daily-report
++          path: hype-src
++          token: ${{ secrets.HYPE_REPO_TOKEN || github.token }}   # secret needed only if that repo is private
++      - name: Build hype sections
++        continue-on-error: true
++        timeout-minutes: 12
++        run: |
++          python -m venv "$RUNNER_TEMP/hype-venv"
++          "$RUNNER_TEMP/hype-venv/bin/pip" install -q -r hype-src/requirements-daily.txt
++          cd hype-src
++          "$RUNNER_TEMP/hype-venv/bin/python" -m trend.daily --mr-repo .. --log ../logs/hype --out "$RUNNER_TEMP/hype-out"
++
+       - name: Run mega-cap alert check
+         env:
++          HYPE_DIR: ${{ runner.temp }}/hype-out
+           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+           # 'close' only for the after-close schedule; open and manual runs don't log
+           ALERT_RUN: ${{ github.event.schedule == '5 21 * * 1-5' && 'close' || 'other' }}
+diff --git a/mega_cap_alert.py b/mega_cap_alert.py
+index 53c7897..cdbc59b 100644
+--- a/mega_cap_alert.py
++++ b/mega_cap_alert.py
+@@ -455,6 +455,22 @@ def _format_ticker_block(s: dict) -> list[str]:
+     ]
+ 
+ 
++def hype_block(name: str) -> list[str]:
++    """
++    A ready-made text block from the trend ("hype") scanner, written by an earlier
++    workflow step into $HYPE_DIR. Without HYPE_DIR the mail is exactly as before.
++    Τμήμα του trend scanner: αν λείπει, το mail του MR φεύγει κανονικά.
++    """
++    folder = os.environ.get("HYPE_DIR")
++    if not folder:
++        return []
++    try:
++        with open(os.path.join(folder, f"{name}.txt"), encoding="utf-8") as f:
++            return f.read().splitlines() + [""]
++    except OSError:
++        return [f"(Hype: η ενότητα '{name}' δεν είναι διαθέσιμη σήμερα.)", ""]
++
++
+ def send_email(
+     mega_scored:        list[dict],
+     watchlist_scored:   list[dict],
+@@ -489,6 +505,7 @@ def send_email(
+             return []
+ 
+     lines = [f"Daily Alert — {now_str}"] + (regime_lines or [""])
++    lines.extend(hype_block("market"))
+ 
+     lines.append("═" * 50)
+     lines.append(f"MEGA-CAP ALERTS (score >= {ALERT_SCORE_THRESHOLD}, tiers {ALERT_CAP_TIERS})")
+@@ -501,6 +518,8 @@ def send_email(
+         lines.append("No qualifying mega-cap opportunities today.")
+         lines.append("")
+ 
++    lines.extend(hype_block("hype"))
++
+     if WATCHLIST:
+         lines.append("═" * 50)
+         lines.append("WATCHLIST (always shown, regardless of score)")

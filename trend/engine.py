@@ -54,8 +54,12 @@ class Result:
 
 def run_backtest(prices: dict, members: pd.DataFrame, panel: Panel, feats: dict,
                  spy_close: pd.Series, selection: str, exit_method: str,
-                 start: str = BACKTEST_START, end: str = DATA_END, cfg: Config = CONFIG) -> Result:
-    if pd.Timestamp(end) > pd.Timestamp(DATA_END):
+                 start: str = BACKTEST_START, end: str = DATA_END, cfg: Config = CONFIG,
+                 forward: bool = False) -> Result:
+    """forward=True: paper trading after the research period. It may pass DATA_END only if
+    it also STARTS after it, so the holdout is never turned into a backtest."""
+    paper = forward and pd.Timestamp(start) > pd.Timestamp(DATA_END)
+    if pd.Timestamp(end) > pd.Timestamp(DATA_END) and not paper:
         raise ValueError(f"end_date {end} is after {DATA_END} (holdout).")
 
     calendar = prices["Close"].index
@@ -73,6 +77,10 @@ def run_backtest(prices: dict, members: pd.DataFrame, panel: Panel, feats: dict,
     days = [i for i, d in enumerate(calendar)
             if pd.Timestamp(start) <= d <= pd.Timestamp(end) and i > 0]
     reviews = review_days(calendar[days[0]:days[-1] + 1], cfg.portfolio.review_weekday)
+    if paper:   # the running week is incomplete: a Monday is not its review day (yet)
+        week = calendar[days[-1]].isocalendar()[:2]
+        reviews = {d for d in reviews
+                   if d.weekday() >= cfg.portfolio.review_weekday or d.isocalendar()[:2] != week}
     slip = cfg.portfolio.slippage_bps / 10_000
 
     cash = cfg.portfolio.initial_capital
