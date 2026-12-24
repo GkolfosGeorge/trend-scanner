@@ -1,0 +1,48 @@
+{
+  "mr": {
+    "data": {
+      "path": "experiments/output/frozen/data_20261221.parquet",
+      "sha256": "333c4cf54fa5390b7e06675e7ac164793f07f01ac532bf1009bc9876434df617"
+    },
+    "membership": {
+      "path": "experiments/output/frozen/membership_20261221.parquet",
+      "sha256": "dd6a14f7432780fbe47acccb50fedbb5c5f8da6c4931a11257c4af305d411fb7"
+    },
+    "spy": {
+      "path": "experiments/output/frozen/spy_20261222.parquet",
+      "sha256": "4ae1cb297d0ccd05b951c3fcba480da1d2ffa15a8889ac2935081240777b090b"
+    },
+    "mr_equity": {
+      "path": "experiments/output/wf/c01/equity.csv",
+      "sha256": "cf4927ab6750413a2e70b3823576fa69c7263043679249ebdafd222ea0dcdd2d"
+    }
+  },
+  "mr_repo_commit_seen": "cddc50384592540762482b7f1685fe93d94ba812",
+  "index": {
+    "SPY": {
+      "file": "spy_ohlc_frozen.parquet",
+      "sha256": "76dd520a951be695c50511efc809ae76c3c134f9e7100e988a4b5240601a361a",
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close"
+      ],
+      "rows": 4170,
+      "first": "2009-01-02",
+      "last": "2025-07-31",
+      "source": "yfinance auto_adjust"
+    },
+    "RSP": {
+      "file": "rsp_close_frozen.parquet",
+      "sha256": "dcc2de481219d919bbb7b59823153e2da17e8dcc23708b5c284910b147b06111",
+      "columns": [
+        "Close"
+      ],
+      "rows": 4170,
+      "first": "2009-01-02",
+      "last": "2025-07-31",
+      "source": "yfinance auto_adjust"
+    }
+  }
+}
