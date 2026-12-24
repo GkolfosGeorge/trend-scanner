@@ -27,9 +27,13 @@ Trend Scanner v2: δεύτερο, ανεξάρτητο σκέλος δίπλα �
 $env:MR_REPO_PATH = "C:\Users\georg\Desktop\mean-reversion-scanner"
 C:\Users\georg\anaconda3\python.exe -m pytest -q
 C:\Users\georg\anaconda3\python.exe -m experiments.phase0_checks
+C:\Users\georg\anaconda3\python.exe -m experiments.check_determinism
+C:\Users\georg\anaconda3\python.exe -m experiments.debug_2012
 ```
 
 - Παράμετροι μόνο από `config_locked.py`.
 - Δεδομένα μόνο μέσω `trend/data.py` (έλεγχος sha256 και κόψιμο στις 2025-07-31). Manifest: `tests/golden/manifest.json`.
 - Τα παγωμένα SPY/RSP είναι στο `experiments/output/frozen/` (εκτός git). **Δεν ξανακατεβαίνουν.**
 - Η γραμμή t του panel χρησιμοποιεί δεδομένα έως το κλείσιμο t. Η απόφαση της ημέρας t διαβάζει τη γραμμή t−1.
+- **numexpr κλειστή** (`trend/__init__.py`): έβγαζε λάθος αποτελέσματα. Μην την ξανανοίξεις.
+- Φάση 2: `run_grid --approved` **μόνο** με ρητή έγκριση του Γιώργου, μετά `evaluate`.
