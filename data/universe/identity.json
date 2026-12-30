@@ -1,0 +1,3459 @@
+{
+ "two_names": {
+  "ACI": [
+   [
+    "today",
+    "Albertsons"
+   ],
+   [
+    "March 11, 2025",
+    "Albertsons"
+   ],
+   [
+    "December 20, 2013",
+    "Arch Coal"
+   ]
+  ],
+  "AM": [
+   [
+    "today",
+    "Antero Midstream"
+   ],
+   [
+    "September 23, 2019",
+    "Antero Midstream"
+   ],
+   [
+    "April 30, 2012",
+    "American Greetings"
+   ]
+  ],
+  "ATI": [
+   [
+    "today",
+    "ATI Inc."
+   ],
+   [
+    "March 24, 2025",
+    "ATI Inc."
+   ],
+   [
+    "September 21, 2020",
+    "Allegheny Technologies"
+   ],
+   [
+    "July 1, 2015",
+    "Allegheny Technologies"
+   ]
+  ],
+  "CLF": [
+   [
+    "today",
+    "Cleveland-Cliffs"
+   ],
+   [
+    "March 1, 2021",
+    "Cleveland-Cliffs"
+   ],
+   [
+    "April 24, 2015",
+    "Cliffs Natural Resources"
+   ],
+   [
+    "April 1, 2014",
+    "Cliff Natural Resources"
+   ]
+  ],
+  "CNX": [
+   [
+    "today",
+    "CNX Resources"
+   ],
+   [
+    "March 4, 2016",
+    "Consol Energy"
+   ]
+  ],
+  "IRT": [
+   [
+    "today",
+    "Independence Realty Trust"
+   ],
+   [
+    "May 19, 2022",
+    "IRT Living"
+   ]
+  ],
+  "NXT": [
+   [
+    "today",
+    "Nextpower"
+   ],
+   [
+    "June 24, 2024",
+    "Nextracker"
+   ]
+  ],
+  "RH": [
+   [
+    "today",
+    "RH"
+   ],
+   [
+    "December 26, 2019",
+    "RH"
+   ],
+   [
+    "February 3, 2017",
+    "Restoration Hardware"
+   ],
+   [
+    "April 6, 2016",
+    "Restoration Hardware"
+   ]
+  ],
+  "VAL": [
+   [
+    "December 1, 2026",
+    "Valaris"
+   ],
+   [
+    "March 20, 2023",
+    "Valaris"
+   ],
+   [
+    "September 23, 2019",
+    "Valaris Limited"
+   ],
+   [
+    "June 2, 2017",
+    "Valspar"
+   ]
+  ],
+  "CCMP": [
+   [
+    "July 7, 2022",
+    "CMC Materials"
+   ],
+   [
+    "December 2, 2019",
+    "Cabot Microelectronics"
+   ]
+  ],
+  "OI": [
+   [
+    "March 30, 2021",
+    "O-I Glass"
+   ],
+   [
+    "December 1, 2016",
+    "Owens-Illinois"
+   ]
+  ],
+  "DNOW": [
+   [
+    "June 22, 2020",
+    "DNOW Inc."
+   ],
+   [
+    "May 30, 2014",
+    "NOW"
+   ]
+  ]
+ },
+ "flagged": {
+  "AA": {
+   "yfinance": "Alcoa Corporation",
+   "index_names": [
+    "Alcoa"
+   ],
+   "name_matches": true
+  },
+  "AAON": {
+   "yfinance": "AAON, Inc.",
+   "index_names": [
+    "AAON"
+   ],
+   "name_matches": true
+  },
+  "ACHC": {
+   "yfinance": "Acadia Healthcare Company, Inc.",
+   "index_names": [
+    "Acadia Healthcare"
+   ],
+   "name_matches": true
+  },
+  "ACI": {
+   "yfinance": "Albertsons Companies, Inc.",
+   "index_names": [
+    "Albertsons",
+    "Arch Coal"
+   ],
+   "name_matches": true
+  },
+  "ACIW": {
+   "yfinance": "ACI Worldwide, Inc.",
+   "index_names": [
+    "ACI Worldwide"
+   ],
+   "name_matches": true
+  },
+  "ACM": {
+   "yfinance": "AECOM",
+   "index_names": [
+    "AECOM"
+   ],
+   "name_matches": true
+  },
+  "ADC": {
+   "yfinance": "Agree Realty Corporation",
+   "index_names": [
+    "Agree Realty"
+   ],
+   "name_matches": true
+  },
+  "ADNT": {
+   "yfinance": "Adient plc",
+   "index_names": [
+    "Adient"
+   ],
+   "name_matches": true
+  },
+  "AEO": {
+   "yfinance": "American Eagle Outfitters, Inc.",
+   "index_names": [
+    "American Eagle Outfitters"
+   ],
+   "name_matches": true
+  },
+  "AFG": {
+   "yfinance": "American Financial Group, Inc.",
+   "index_names": [
+    "American Financial Group"
+   ],
+   "name_matches": true
+  },
+  "AGCO": {
+   "yfinance": "AGCO Corporation",
+   "index_names": [
+    "AGCO"
+   ],
+   "name_matches": true
+  },
+  "AIT": {
+   "yfinance": "Applied Industrial Technologies, Inc.",
+   "index_names": [
+    "Applied Industrial Technologies"
+   ],
+   "name_matches": true
+  },
+  "ALGM": {
+   "yfinance": "Allegro MicroSystems, Inc.",
+   "index_names": [
+    "Allegro MicroSystems",
+    "Allegro Microsystems"
+   ],
+   "name_matches": true
+  },
+  "ALLY": {
+   "yfinance": "Ally Financial Inc.",
+   "index_names": [
+    "Ally Financial"
+   ],
+   "name_matches": true
+  },
+  "ALV": {
+   "yfinance": "Autoliv, Inc.",
+   "index_names": [
+    "Autoliv"
+   ],
+   "name_matches": true
+  },
+  "AM": {
+   "yfinance": "Antero Midstream Corporation",
+   "index_names": [
+    "American Greetings",
+    "Antero Midstream"
+   ],
+   "name_matches": true
+  },
+  "AMCX": {
+   "yfinance": "AMC Global Media Inc.",
+   "index_names": [
+    "AMC Networks"
+   ],
+   "name_matches": true
+  },
+  "AMH": {
+   "yfinance": "American Homes 4 Rent",
+   "index_names": [
+    "American Homes 4 Rent"
+   ],
+   "name_matches": true
+  },
+  "AMKR": {
+   "yfinance": "Amkor Technology, Inc.",
+   "index_names": [
+    "Amkor Technology"
+   ],
+   "name_matches": true
+  },
+  "APG": {
+   "yfinance": "APi Group Corporation",
+   "index_names": [
+    "APi Group"
+   ],
+   "name_matches": true
+  },
+  "APPF": {
+   "yfinance": "AppFolio, Inc.",
+   "index_names": [
+    "AppFolio"
+   ],
+   "name_matches": true
+  },
+  "APPS": {
+   "yfinance": "Digital Turbine, Inc.",
+   "index_names": [
+    "Digital Turbine"
+   ],
+   "name_matches": true
+  },
+  "AR": {
+   "yfinance": "Antero Resources Corporation",
+   "index_names": [
+    "Antero Resources"
+   ],
+   "name_matches": true
+  },
+  "ARMK": {
+   "yfinance": "Aramark",
+   "index_names": [
+    "Aramark"
+   ],
+   "name_matches": true
+  },
+  "ARW": {
+   "yfinance": "Arrow Electronics, Inc.",
+   "index_names": [
+    "Arrow Electronics"
+   ],
+   "name_matches": true
+  },
+  "ARWR": {
+   "yfinance": "Arrowhead Pharmaceuticals, Inc.",
+   "index_names": [
+    "Arrowhead Pharmaceuticals"
+   ],
+   "name_matches": true
+  },
+  "ASB": {
+   "yfinance": "Associated Banc-Corp",
+   "index_names": [
+    "Associated Bank"
+   ],
+   "name_matches": true
+  },
+  "ASH": {
+   "yfinance": "Ashland Inc.",
+   "index_names": [
+    "Ashland Inc.[2]"
+   ],
+   "name_matches": true
+  },
+  "ATR": {
+   "yfinance": "AptarGroup, Inc.",
+   "index_names": [
+    "AptarGroup"
+   ],
+   "name_matches": true
+  },
+  "AVAV": {
+   "yfinance": "AeroVironment, Inc.",
+   "index_names": [
+    "AeroVironment"
+   ],
+   "name_matches": true
+  },
+  "AVNT": {
+   "yfinance": "Avient Corporation",
+   "index_names": [
+    "Avient"
+   ],
+   "name_matches": true
+  },
+  "AVT": {
+   "yfinance": "Avnet, Inc.",
+   "index_names": [
+    "Avnet"
+   ],
+   "name_matches": true
+  },
+  "AVTR": {
+   "yfinance": "Avantor, Inc.",
+   "index_names": [
+    "Avantor"
+   ],
+   "name_matches": true
+  },
+  "AXTA": {
+   "yfinance": "Axalta Coating Systems Ltd.",
+   "index_names": [
+    "Axalta"
+   ],
+   "name_matches": true
+  },
+  "AZTA": {
+   "yfinance": "Azenta, Inc.",
+   "index_names": [
+    "Azenta"
+   ],
+   "name_matches": true
+  },
+  "BC": {
+   "yfinance": "Brunswick Corporation",
+   "index_names": [
+    "Brunswick"
+   ],
+   "name_matches": true
+  },
+  "BCO": {
+   "yfinance": "The Brink's Company",
+   "index_names": [
+    "Brink's",
+    "The Brink's Company"
+   ],
+   "name_matches": true
+  },
+  "BDC": {
+   "yfinance": "Belden Inc.",
+   "index_names": [
+    "Belden",
+    "Belden Inc."
+   ],
+   "name_matches": true
+  },
+  "BFH": {
+   "yfinance": "Bread Financial Holdings, Inc.",
+   "index_names": [
+    "Bread Financial"
+   ],
+   "name_matches": true
+  },
+  "BILL": {
+   "yfinance": "BILL Holdings, Inc.",
+   "index_names": [
+    "BILL Holdings",
+    "Bill Holdings"
+   ],
+   "name_matches": true
+  },
+  "BJ": {
+   "yfinance": "BJ's Wholesale Club Holdings, Inc.",
+   "index_names": [
+    "BJ's Wholesale Club"
+   ],
+   "name_matches": true
+  },
+  "BLKB": {
+   "yfinance": "Blackbaud, Inc.",
+   "index_names": [
+    "Blackbaud"
+   ],
+   "name_matches": true
+  },
+  "BMR": {
+   "yfinance": "Beamr Imaging Ltd.",
+   "index_names": [
+    "BioMed Realty Trust"
+   ],
+   "name_matches": false
+  },
+  "BMRN": {
+   "yfinance": "BioMarin Pharmaceutical Inc.",
+   "index_names": [
+    "BioMarin Pharmaceutical"
+   ],
+   "name_matches": true
+  },
+  "BOH": {
+   "yfinance": "Bank of Hawaii Corporation",
+   "index_names": [
+    "Bank of Hawaii"
+   ],
+   "name_matches": true
+  },
+  "BRBR": {
+   "yfinance": "BellRing Brands, Inc.",
+   "index_names": [
+    "BellRing Brands"
+   ],
+   "name_matches": true
+  },
+  "BRKR": {
+   "yfinance": "Bruker Corporation",
+   "index_names": [
+    "Bruker"
+   ],
+   "name_matches": true
+  },
+  "BRX": {
+   "yfinance": "Brixmor Property Group Inc.",
+   "index_names": [
+    "Brixmor Property Group"
+   ],
+   "name_matches": true
+  },
+  "BTU": {
+   "yfinance": "Peabody Energy Corporation",
+   "index_names": [
+    "Peabody Energy"
+   ],
+   "name_matches": true
+  },
+  "BURL": {
+   "yfinance": "Burlington Stores, Inc.",
+   "index_names": [
+    "Burlington Stores"
+   ],
+   "name_matches": true
+  },
+  "BWXT": {
+   "yfinance": "BWX Technologies, Inc.",
+   "index_names": [
+    "BWX Technologies"
+   ],
+   "name_matches": true
+  },
+  "BYD": {
+   "yfinance": "Boyd Gaming Corporation",
+   "index_names": [
+    "Boyd Gaming"
+   ],
+   "name_matches": true
+  },
+  "CABO": {
+   "yfinance": "Cable One, Inc.",
+   "index_names": [
+    "Cable One"
+   ],
+   "name_matches": true
+  },
+  "CACI": {
+   "yfinance": "CACI International Inc",
+   "index_names": [
+    "CACI International"
+   ],
+   "name_matches": true
+  },
+  "CAKE": {
+   "yfinance": "The Cheesecake Factory Incorporated",
+   "index_names": [
+    "Cheesecake Factory"
+   ],
+   "name_matches": true
+  },
+  "CALX": {
+   "yfinance": "Calix, Inc.",
+   "index_names": [
+    "Calix"
+   ],
+   "name_matches": true
+  },
+  "CAR": {
+   "yfinance": "Avis Budget Group, Inc.",
+   "index_names": [
+    "Avis Budget Group"
+   ],
+   "name_matches": true
+  },
+  "CARS": {
+   "yfinance": "Cars.com Inc.",
+   "index_names": [
+    "Cars.com"
+   ],
+   "name_matches": true
+  },
+  "CART": {
+   "yfinance": "Maplebear Inc.",
+   "index_names": [
+    "Maplebear Inc."
+   ],
+   "name_matches": true
+  },
+  "CATY": {
+   "yfinance": "Cathay General Bancorp",
+   "index_names": [
+    "Cathay Bank"
+   ],
+   "name_matches": true
+  },
+  "CAVA": {
+   "yfinance": "CAVA Group, Inc.",
+   "index_names": [
+    "Cava Group"
+   ],
+   "name_matches": true
+  },
+  "CBRL": {
+   "yfinance": "Cracker Barrel Old Country Store, Inc.",
+   "index_names": [
+    "Cracker Barrel"
+   ],
+   "name_matches": true
+  },
+  "CBSH": {
+   "yfinance": "Commerce Bancshares, Inc.",
+   "index_names": [
+    "Commerce Bancshares"
+   ],
+   "name_matches": true
+  },
+  "CBT": {
+   "yfinance": "Cabot Corporation",
+   "index_names": [
+    "Cabot Corp"
+   ],
+   "name_matches": true
+  },
+  "CC": {
+   "yfinance": "The Chemours Company",
+   "index_names": [
+    "Chemours"
+   ],
+   "name_matches": true
+  },
+  "CCK": {
+   "yfinance": "Crown Holdings, Inc.",
+   "index_names": [
+    "Crown Holdings"
+   ],
+   "name_matches": true
+  },
+  "CDP": {
+   "yfinance": "COPT Defense Properties",
+   "index_names": [
+    "COPT Defense Properties"
+   ],
+   "name_matches": true
+  },
+  "CELH": {
+   "yfinance": "Celsius Holdings, Inc.",
+   "index_names": [
+    "Celsius Holdings"
+   ],
+   "name_matches": true
+  },
+  "CFR": {
+   "yfinance": "Cullen/Frost Bankers, Inc.",
+   "index_names": [
+    "Frost Bank"
+   ],
+   "name_matches": false
+  },
+  "CG": {
+   "yfinance": "The Carlyle Group Inc.",
+   "index_names": [
+    "Carlyle Group",
+    "Carlyle Group (The)"
+   ],
+   "name_matches": true
+  },
+  "CGNX": {
+   "yfinance": "Cognex Corporation",
+   "index_names": [
+    "Cognex"
+   ],
+   "name_matches": true
+  },
+  "CHDN": {
+   "yfinance": "Churchill Downs Incorporated",
+   "index_names": [
+    "Churchill Downs",
+    "Churchill Downs Inc."
+   ],
+   "name_matches": true
+  },
+  "CHE": {
+   "yfinance": "Chemed Corporation",
+   "index_names": [
+    "Chemed Corp."
+   ],
+   "name_matches": true
+  },
+  "CHH": {
+   "yfinance": "Choice Hotels International, Inc.",
+   "index_names": [
+    "Choice Hotels"
+   ],
+   "name_matches": true
+  },
+  "CHRD": {
+   "yfinance": "Chord Energy Corporation",
+   "index_names": [
+    "Chord Energy"
+   ],
+   "name_matches": true
+  },
+  "CHWY": {
+   "yfinance": "Chewy, Inc.",
+   "index_names": [
+    "Chewy"
+   ],
+   "name_matches": true
+  },
+  "CLB": {
+   "yfinance": "Core Laboratories Inc.",
+   "index_names": [
+    "Core Laboratories"
+   ],
+   "name_matches": true
+  },
+  "CLH": {
+   "yfinance": "Clean Harbors, Inc.",
+   "index_names": [
+    "Clean Harbors"
+   ],
+   "name_matches": true
+  },
+  "CMC": {
+   "yfinance": "Commercial Metals Company",
+   "index_names": [
+    "Commercial Metals"
+   ],
+   "name_matches": true
+  },
+  "CMP": {
+   "yfinance": "Compass Minerals International, Inc.",
+   "index_names": [
+    "Compass Minerals"
+   ],
+   "name_matches": true
+  },
+  "CNH": {
+   "yfinance": "CNH Industrial N.V.",
+   "index_names": [
+    "CNH Industrial"
+   ],
+   "name_matches": true
+  },
+  "CNK": {
+   "yfinance": "Cinemark Holdings, Inc.",
+   "index_names": [
+    "Cinemark Holdings"
+   ],
+   "name_matches": true
+  },
+  "CNL": {
+   "yfinance": "Collective Mining Ltd.",
+   "index_names": [
+    "CLECO"
+   ],
+   "name_matches": false
+  },
+  "CNM": {
+   "yfinance": "Core & Main, Inc.",
+   "index_names": [
+    "Core & Main"
+   ],
+   "name_matches": true
+  },
+  "CNO": {
+   "yfinance": "CNO Financial Group, Inc.",
+   "index_names": [
+    "CNO Financial Group"
+   ],
+   "name_matches": true
+  },
+  "CNXC": {
+   "yfinance": "Concentrix Corporation",
+   "index_names": [
+    "Concentrix"
+   ],
+   "name_matches": true
+  },
+  "COKE": {
+   "yfinance": "Coca-Cola Consolidated, Inc.",
+   "index_names": [
+    "Coca-Cola Consolidated"
+   ],
+   "name_matches": true
+  },
+  "COLB": {
+   "yfinance": "Columbia Banking System, Inc.",
+   "index_names": [
+    "Columbia Banking System"
+   ],
+   "name_matches": true
+  },
+  "COLM": {
+   "yfinance": "Columbia Sportswear Company",
+   "index_names": [
+    "Columbia Sportswear"
+   ],
+   "name_matches": true
+  },
+  "CR": {
+   "yfinance": "Crane Company",
+   "index_names": [
+    "Crane",
+    "Crane (new)"
+   ],
+   "name_matches": true
+  },
+  "CRC": {
+   "yfinance": "California Resources Corporation",
+   "index_names": [
+    "California Resources"
+   ],
+   "name_matches": true
+  },
+  "CRI": {
+   "yfinance": "Carter's, Inc.",
+   "index_names": [
+    "Carter's"
+   ],
+   "name_matches": true
+  },
+  "CRNC": {
+   "yfinance": "Cerence Inc.",
+   "index_names": [
+    "Cerence"
+   ],
+   "name_matches": true
+  },
+  "CROX": {
+   "yfinance": "Crocs, Inc.",
+   "index_names": [
+    "Crocs"
+   ],
+   "name_matches": true
+  },
+  "CRS": {
+   "yfinance": "Carpenter Technology Corporation",
+   "index_names": [
+    "Carpenter Technology"
+   ],
+   "name_matches": true
+  },
+  "CRUS": {
+   "yfinance": "Cirrus Logic, Inc.",
+   "index_names": [
+    "Cirrus Logic"
+   ],
+   "name_matches": true
+  },
+  "CSL": {
+   "yfinance": "Carlisle Companies Incorporated",
+   "index_names": [
+    "Carlisle Companies"
+   ],
+   "name_matches": true
+  },
+  "CUBE": {
+   "yfinance": "CubeSmart",
+   "index_names": [
+    "CubeSmart"
+   ],
+   "name_matches": true
+  },
+  "CUZ": {
+   "yfinance": "Cousins Properties Incorporated",
+   "index_names": [
+    "Cousins Properties"
+   ],
+   "name_matches": true
+  },
+  "CVLT": {
+   "yfinance": "Commvault Systems, Inc.",
+   "index_names": [
+    "CommVault Systems"
+   ],
+   "name_matches": true
+  },
+  "CW": {
+   "yfinance": "Curtiss-Wright Corporation",
+   "index_names": [
+    "Curtiss-Wright"
+   ],
+   "name_matches": true
+  },
+  "CXT": {
+   "yfinance": "Crane NXT, Co.",
+   "index_names": [
+    "Crane NXT"
+   ],
+   "name_matches": true
+  },
+  "CXW": {
+   "yfinance": "CoreCivic, Inc.",
+   "index_names": [
+    "CoreCivic"
+   ],
+   "name_matches": true
+  },
+  "CYH": {
+   "yfinance": "Community Health Systems, Inc.",
+   "index_names": [
+    "Community Health Systems"
+   ],
+   "name_matches": true
+  },
+  "CYN": {
+   "yfinance": "Cyngn Inc.",
+   "index_names": [
+    "City National Corp"
+   ],
+   "name_matches": false
+  },
+  "CYTK": {
+   "yfinance": "Cytokinetics, Incorporated",
+   "index_names": [
+    "Cytokinetics"
+   ],
+   "name_matches": true
+  },
+  "DAN": {
+   "yfinance": "Dana Incorporated",
+   "index_names": [
+    "Dana Incorporated"
+   ],
+   "name_matches": true
+  },
+  "DAR": {
+   "yfinance": "Darling Ingredients Inc.",
+   "index_names": [
+    "Darling Ingredients"
+   ],
+   "name_matches": true
+  },
+  "DBD": {
+   "yfinance": "Diebold Nixdorf, Incorporated",
+   "index_names": [
+    "Diebold Nixdorf"
+   ],
+   "name_matches": true
+  },
+  "DBX": {
+   "yfinance": "Dropbox, Inc.",
+   "index_names": [
+    "Dropbox"
+   ],
+   "name_matches": true
+  },
+  "DCI": {
+   "yfinance": "Donaldson Company, Inc.",
+   "index_names": [
+    "Donaldson Company"
+   ],
+   "name_matches": true
+  },
+  "DDD": {
+   "yfinance": "3D Systems Corporation",
+   "index_names": [
+    "3D Systems"
+   ],
+   "name_matches": true
+  },
+  "DDS": {
+   "yfinance": "Dillard's, Inc.",
+   "index_names": [
+    "Dillard's"
+   ],
+   "name_matches": true
+  },
+  "DEI": {
+   "yfinance": "Douglas Emmett, Inc.",
+   "index_names": [
+    "Douglas Emmett"
+   ],
+   "name_matches": true
+  },
+  "DHC": {
+   "yfinance": "Diversified Healthcare Trust",
+   "index_names": [
+    "Diversified Healthcare Trust"
+   ],
+   "name_matches": true
+  },
+  "DINO": {
+   "yfinance": "HF Sinclair Corporation",
+   "index_names": [
+    "HF Sinclair"
+   ],
+   "name_matches": true
+  },
+  "DKS": {
+   "yfinance": "DICK'S Sporting Goods, Inc.",
+   "index_names": [
+    "Dick's Sporting Goods"
+   ],
+   "name_matches": true
+  },
+  "DLB": {
+   "yfinance": "Dolby Laboratories, Inc.",
+   "index_names": [
+    "Dolby"
+   ],
+   "name_matches": true
+  },
+  "DLX": {
+   "yfinance": "Deluxe Corporation",
+   "index_names": [
+    "Deluxe Corporation"
+   ],
+   "name_matches": true
+  },
+  "DNOW": {
+   "yfinance": "DNOW Inc.",
+   "index_names": [
+    "DNOW Inc.",
+    "NOW"
+   ],
+   "name_matches": true
+  },
+  "DOCS": {
+   "yfinance": "Doximity, Inc.",
+   "index_names": [
+    "Doximity"
+   ],
+   "name_matches": true
+  },
+  "DOCU": {
+   "yfinance": "DocuSign, Inc.",
+   "index_names": [
+    "Docusign"
+   ],
+   "name_matches": true
+  },
+  "DT": {
+   "yfinance": "Dynatrace, Inc.",
+   "index_names": [
+    "Dynatrace"
+   ],
+   "name_matches": true
+  },
+  "DTM": {
+   "yfinance": "DT Midstream, Inc.",
+   "index_names": [
+    "DT Midstream"
+   ],
+   "name_matches": true
+  },
+  "DUOL": {
+   "yfinance": "Duolingo, Inc.",
+   "index_names": [
+    "Duolingo"
+   ],
+   "name_matches": true
+  },
+  "DY": {
+   "yfinance": "Dycom Industries, Inc.",
+   "index_names": [
+    "Dycom Industries"
+   ],
+   "name_matches": true
+  },
+  "EAT": {
+   "yfinance": "Brinker International, Inc.",
+   "index_names": [
+    "Brinker International"
+   ],
+   "name_matches": true
+  },
+  "EBS": {
+   "yfinance": "Emergent BioSolutions Inc.",
+   "index_names": [
+    "Emergent BioSolutions"
+   ],
+   "name_matches": true
+  },
+  "EEFT": {
+   "yfinance": "Euronet Worldwide, Inc.",
+   "index_names": [
+    "Euronet Worldwide"
+   ],
+   "name_matches": true
+  },
+  "EGP": {
+   "yfinance": "EastGroup Properties, Inc.",
+   "index_names": [
+    "EastGroup Properties"
+   ],
+   "name_matches": true
+  },
+  "EHC": {
+   "yfinance": "Encompass Health Corporation",
+   "index_names": [
+    "Encompass Health",
+    "Encompass Health Corp."
+   ],
+   "name_matches": true
+  },
+  "ELF": {
+   "yfinance": "e.l.f. Beauty, Inc.",
+   "index_names": [
+    "e.l.f. Beauty"
+   ],
+   "name_matches": true
+  },
+  "ELS": {
+   "yfinance": "Equity LifeStyle Properties, Inc.",
+   "index_names": [
+    "Equity Lifestyle Properties"
+   ],
+   "name_matches": true
+  },
+  "ENOV": {
+   "yfinance": "Enovis Corporation",
+   "index_names": [
+    "Enovis"
+   ],
+   "name_matches": true
+  },
+  "ENR": {
+   "member_from": "2015-01-01",
+   "prices_from": "2015-06-12",
+   "first_in_spell": "2015-06-12",
+   "gap_sessions": 0,
+   "yfinance": "Energizer Holdings, Inc.",
+   "index_names": [
+    "Energizer"
+   ],
+   "name_matches": true
+  },
+  "ENS": {
+   "yfinance": "EnerSys",
+   "index_names": [
+    "EnerSys"
+   ],
+   "name_matches": true
+  },
+  "ENSG": {
+   "yfinance": "The Ensign Group, Inc.",
+   "index_names": [
+    "Ensign Group"
+   ],
+   "name_matches": true
+  },
+  "ENTG": {
+   "yfinance": "Entegris, Inc.",
+   "index_names": [
+    "Entegris"
+   ],
+   "name_matches": true
+  },
+  "EPC": {
+   "yfinance": "Edgewell Personal Care Company",
+   "index_names": [
+    "Edgewell Personal Care"
+   ],
+   "name_matches": true
+  },
+  "EPR": {
+   "yfinance": "EPR Properties",
+   "index_names": [
+    "EPR Properties"
+   ],
+   "name_matches": true
+  },
+  "EQH": {
+   "yfinance": "Equitable Holdings, Inc.",
+   "index_names": [
+    "Equitable Holdings"
+   ],
+   "name_matches": true
+  },
+  "ESAB": {
+   "yfinance": "ESAB Corporation",
+   "index_names": [
+    "ESAB"
+   ],
+   "name_matches": true
+  },
+  "ESNT": {
+   "yfinance": "Essent Group Ltd.",
+   "index_names": [
+    "Essent Group Ltd",
+    "Essent Group Ltd."
+   ],
+   "name_matches": true
+  },
+  "EVR": {
+   "yfinance": "Evercore Inc.",
+   "index_names": [
+    "Evercore"
+   ],
+   "name_matches": true
+  },
+  "EWBC": {
+   "yfinance": "East West Bancorp, Inc.",
+   "index_names": [
+    "East West Bancorp"
+   ],
+   "name_matches": true
+  },
+  "EXEL": {
+   "yfinance": "Exelixis, Inc.",
+   "index_names": [
+    "Exelixis"
+   ],
+   "name_matches": true
+  },
+  "EXLS": {
+   "yfinance": "ExlService Holdings, Inc.",
+   "index_names": [
+    "EXL Service"
+   ],
+   "name_matches": true
+  },
+  "EXP": {
+   "yfinance": "Eagle Materials Inc.",
+   "index_names": [
+    "Eagle Materials"
+   ],
+   "name_matches": true
+  },
+  "EXPO": {
+   "yfinance": "Exponent, Inc.",
+   "index_names": [
+    "Exponent",
+    "Exponent, Inc."
+   ],
+   "name_matches": true
+  },
+  "FAF": {
+   "yfinance": "First American Financial Corporation",
+   "index_names": [
+    "First American Financial Corporation"
+   ],
+   "name_matches": true
+  },
+  "FBIN": {
+   "yfinance": "Fortune Brands Innovations, Inc.",
+   "index_names": [
+    "Fortune Brands Innovations"
+   ],
+   "name_matches": true
+  },
+  "FCFS": {
+   "yfinance": "FirstCash Holdings, Inc.",
+   "index_names": [
+    "FirstCash"
+   ],
+   "name_matches": true
+  },
+  "FCN": {
+   "yfinance": "FTI Consulting, Inc.",
+   "index_names": [
+    "FTI Consulting"
+   ],
+   "name_matches": true
+  },
+  "FFIN": {
+   "yfinance": "First Financial Bankshares, Inc.",
+   "index_names": [
+    "First Financial",
+    "First Financial Bankshares"
+   ],
+   "name_matches": true
+  },
+  "FHI": {
+   "yfinance": "Federated Hermes, Inc.",
+   "index_names": [
+    "Federated Hermes"
+   ],
+   "name_matches": true
+  },
+  "FIVE": {
+   "yfinance": "Five Below, Inc.",
+   "index_names": [
+    "Five Below"
+   ],
+   "name_matches": true
+  },
+  "FLG": {
+   "yfinance": "Flagstar Bank, National Association",
+   "index_names": [
+    "Flagstar Bank"
+   ],
+   "name_matches": true
+  },
+  "FLO": {
+   "yfinance": "Flowers Foods, Inc.",
+   "index_names": [
+    "Flowers Foods"
+   ],
+   "name_matches": true
+  },
+  "FN": {
+   "yfinance": "Fabrinet",
+   "index_names": [
+    "Fabrinet"
+   ],
+   "name_matches": true
+  },
+  "FNB": {
+   "yfinance": "F.N.B. Corporation",
+   "index_names": [
+    "FNB Corporation"
+   ],
+   "name_matches": true
+  },
+  "FND": {
+   "yfinance": "Floor & Decor Holdings, Inc.",
+   "index_names": [
+    "Floor & Decor"
+   ],
+   "name_matches": true
+  },
+  "FNF": {
+   "yfinance": "Fidelity National Financial, Inc.",
+   "index_names": [
+    "Fidelity National Financial"
+   ],
+   "name_matches": true
+  },
+  "FOUR": {
+   "yfinance": "Shift4 Payments, Inc.",
+   "index_names": [
+    "Shift4"
+   ],
+   "name_matches": true
+  },
+  "FOXF": {
+   "yfinance": "Fox Factory Holding Corp.",
+   "index_names": [
+    "Fox Factory"
+   ],
+   "name_matches": true
+  },
+  "FR": {
+   "yfinance": "First Industrial Realty Trust, Inc.",
+   "index_names": [
+    "First Industrial Realty Trust"
+   ],
+   "name_matches": true
+  },
+  "FULT": {
+   "yfinance": "Fulton Financial Corporation",
+   "index_names": [
+    "Fulton Financial Corporation"
+   ],
+   "name_matches": true
+  },
+  "G": {
+   "yfinance": "Genpact Limited",
+   "index_names": [
+    "Genpact"
+   ],
+   "name_matches": true
+  },
+  "GAP": {
+   "yfinance": "The Gap, Inc.",
+   "index_names": [
+    "Gap Inc."
+   ],
+   "name_matches": true
+  },
+  "GATX": {
+   "yfinance": "GATX Corporation",
+   "index_names": [
+    "GATX"
+   ],
+   "name_matches": true
+  },
+  "GBCI": {
+   "yfinance": "Glacier Bancorp, Inc.",
+   "index_names": [
+    "Glacier Bancorp"
+   ],
+   "name_matches": true
+  },
+  "GDOT": {
+   "yfinance": "Green Dot Corporation",
+   "index_names": [
+    "Green Dot",
+    "Green Dot Corp"
+   ],
+   "name_matches": true
+  },
+  "GEF": {
+   "yfinance": "Greif, Inc.",
+   "index_names": [
+    "Greif, Inc."
+   ],
+   "name_matches": true
+  },
+  "GEO": {
+   "yfinance": "The GEO Group, Inc.",
+   "index_names": [
+    "GEO Group"
+   ],
+   "name_matches": true
+  },
+  "GGG": {
+   "yfinance": "Graco Inc.",
+   "index_names": [
+    "Graco Inc."
+   ],
+   "name_matches": true
+  },
+  "GLPI": {
+   "yfinance": "Gaming and Leisure Properties, Inc.",
+   "index_names": [
+    "Gaming and Leisure Properties"
+   ],
+   "name_matches": true
+  },
+  "GMED": {
+   "yfinance": "Globus Medical, Inc.",
+   "index_names": [
+    "Globus Medical"
+   ],
+   "name_matches": true
+  },
+  "GNTX": {
+   "yfinance": "Gentex Corporation",
+   "index_names": [
+    "Gentex"
+   ],
+   "name_matches": true
+  },
+  "GO": {
+   "yfinance": "Grocery Outlet Holding Corp.",
+   "index_names": [
+    "Grocery Outlet"
+   ],
+   "name_matches": true
+  },
+  "GPK": {
+   "yfinance": "Graphic Packaging Holding Company",
+   "index_names": [
+    "Graphic Packaging"
+   ],
+   "name_matches": true
+  },
+  "GPOR": {
+   "yfinance": "Gulfport Energy Corporation",
+   "index_names": [
+    "Gulfport Energy Corp"
+   ],
+   "name_matches": true
+  },
+  "GTM": {
+   "yfinance": "ZoomInfo Technologies Inc.",
+   "index_names": [
+    "ZoomInfo"
+   ],
+   "name_matches": true
+  },
+  "GVA": {
+   "yfinance": "Granite Construction Incorporated",
+   "index_names": [
+    "Granite Construction"
+   ],
+   "name_matches": true
+  },
+  "GWRE": {
+   "yfinance": "Guidewire Software, Inc.",
+   "index_names": [
+    "Guidewire Software"
+   ],
+   "name_matches": true
+  },
+  "GXO": {
+   "yfinance": "GXO Logistics, Inc.",
+   "index_names": [
+    "GXO Logistics"
+   ],
+   "name_matches": true
+  },
+  "H": {
+   "yfinance": "Hyatt Hotels Corporation",
+   "index_names": [
+    "Hyatt"
+   ],
+   "name_matches": true
+  },
+  "HAE": {
+   "yfinance": "Haemonetics Corporation",
+   "index_names": [
+    "Haemonetics"
+   ],
+   "name_matches": true
+  },
+  "HAIN": {
+   "yfinance": "The Hain Celestial Group, Inc.",
+   "index_names": [
+    "Hain Celestial Group",
+    "The Hain Celestial Group"
+   ],
+   "name_matches": true
+  },
+  "HALO": {
+   "yfinance": "Halozyme Therapeutics, Inc.",
+   "index_names": [
+    "Halozyme"
+   ],
+   "name_matches": true
+  },
+  "HCSG": {
+   "yfinance": "Healthcare Services Group, Inc.",
+   "index_names": [
+    "Healthcare Services Group"
+   ],
+   "name_matches": true
+  },
+  "HE": {
+   "yfinance": "Hawaiian Electric Industries, Inc.",
+   "index_names": [
+    "Hawaiian Electric Industries"
+   ],
+   "name_matches": true
+  },
+  "HELE": {
+   "yfinance": "Helen of Troy Limited",
+   "index_names": [
+    "Helen of Troy",
+    "Helen of Troy Limited"
+   ],
+   "name_matches": true
+  },
+  "HGV": {
+   "yfinance": "Hilton Grand Vacations Inc.",
+   "index_names": [
+    "Hilton Grand Vacations"
+   ],
+   "name_matches": true
+  },
+  "HIMS": {
+   "yfinance": "Hims & Hers Health, Inc.",
+   "index_names": [
+    "Hims & Hers Health"
+   ],
+   "name_matches": true
+  },
+  "HIW": {
+   "yfinance": "Highwoods Properties, Inc.",
+   "index_names": [
+    "Highwoods Properties"
+   ],
+   "name_matches": true
+  },
+  "HLI": {
+   "yfinance": "Houlihan Lokey, Inc.",
+   "index_names": [
+    "Houlihan Lokey"
+   ],
+   "name_matches": true
+  },
+  "HLNE": {
+   "yfinance": "Hamilton Lane Incorporated",
+   "index_names": [
+    "Hamilton Lane"
+   ],
+   "name_matches": true
+  },
+  "HNI": {
+   "yfinance": "HNI Corporation",
+   "index_names": [
+    "HNI Corporation"
+   ],
+   "name_matches": true
+  },
+  "HOMB": {
+   "yfinance": "Home BancShares, Inc.",
+   "index_names": [
+    "Home BancShares"
+   ],
+   "name_matches": true
+  },
+  "HPP": {
+   "yfinance": "Hudson Pacific Properties, Inc.",
+   "index_names": [
+    "Hudson Pacific Properties"
+   ],
+   "name_matches": true
+  },
+  "HQY": {
+   "yfinance": "HealthEquity, Inc.",
+   "index_names": [
+    "HealthEquity"
+   ],
+   "name_matches": true
+  },
+  "HR": {
+   "yfinance": "Healthcare Realty Trust Incorporated",
+   "index_names": [
+    "Healthcare Realty Trust"
+   ],
+   "name_matches": true
+  },
+  "HTZ": {
+   "yfinance": "Hertz Global Holdings, Inc.",
+   "index_names": [
+    "Hertz"
+   ],
+   "name_matches": true
+  },
+  "HWC": {
+   "yfinance": "Hancock Whitney Corporation",
+   "index_names": [
+    "Hancock Whitney"
+   ],
+   "name_matches": true
+  },
+  "HXL": {
+   "yfinance": "Hexcel Corporation",
+   "index_names": [
+    "Hexcel"
+   ],
+   "name_matches": true
+  },
+  "HZN": {
+   "yfinance": "Bright Horizon Energy Corporation",
+   "index_names": [
+    "Bright Horizon Energy Corporation"
+   ],
+   "name_matches": true
+  },
+  "IART": {
+   "yfinance": "Integra LifeSciences Holdings Corporation",
+   "index_names": [
+    "Integra LifeSciences"
+   ],
+   "name_matches": true
+  },
+  "IBOC": {
+   "yfinance": "International Bancshares Corporation",
+   "index_names": [
+    "Intl Bancshares Corp"
+   ],
+   "name_matches": true
+  },
+  "ICUI": {
+   "yfinance": "ICU Medical, Inc.",
+   "index_names": [
+    "ICU Medical"
+   ],
+   "name_matches": true
+  },
+  "IDA": {
+   "yfinance": "IDACORP, Inc.",
+   "index_names": [
+    "Idacorp"
+   ],
+   "name_matches": true
+  },
+  "IDCC": {
+   "yfinance": "InterDigital, Inc.",
+   "index_names": [
+    "InterDigital"
+   ],
+   "name_matches": true
+  },
+  "INGN": {
+   "yfinance": "Inogen, Inc.",
+   "index_names": [
+    "Inogen"
+   ],
+   "name_matches": true
+  },
+  "INGR": {
+   "yfinance": "Ingredion Incorporated",
+   "index_names": [
+    "Ingredion"
+   ],
+   "name_matches": true
+  },
+  "IRT": {
+   "yfinance": "Independence Realty Trust, Inc.",
+   "index_names": [
+    "IRT Living",
+    "Independence Realty Trust"
+   ],
+   "name_matches": true
+  },
+  "JACK": {
+   "yfinance": "Jack in the Box Inc.",
+   "index_names": [
+    "Jack in the Box"
+   ],
+   "name_matches": true
+  },
+  "JAZZ": {
+   "yfinance": "Jazz Pharmaceuticals plc",
+   "index_names": [
+    "Jazz Pharmaceuticals"
+   ],
+   "name_matches": true
+  },
+  "JBGS": {
+   "yfinance": "JBG SMITH Properties",
+   "index_names": [
+    "JBG Smith"
+   ],
+   "name_matches": true
+  },
+  "JBLU": {
+   "yfinance": "JetBlue Airways Corporation",
+   "index_names": [
+    "JetBlue"
+   ],
+   "name_matches": true
+  },
+  "JLL": {
+   "yfinance": "Jones Lang LaSalle Incorporated",
+   "index_names": [
+    "Jones Lang LaSalle"
+   ],
+   "name_matches": true
+  },
+  "KBH": {
+   "yfinance": "KB Home",
+   "index_names": [
+    "KB Home"
+   ],
+   "name_matches": true
+  },
+  "KBR": {
+   "yfinance": "KBR, Inc.",
+   "index_names": [
+    "KBR, Inc."
+   ],
+   "name_matches": true
+  },
+  "KD": {
+   "yfinance": "Kyndryl Holdings, Inc.",
+   "index_names": [
+    "Kyndryl"
+   ],
+   "name_matches": true
+  },
+  "KEX": {
+   "yfinance": "Kirby Corporation",
+   "index_names": [
+    "Kirby Corporation"
+   ],
+   "name_matches": true
+  },
+  "KMPR": {
+   "yfinance": "Kemper Corporation",
+   "index_names": [
+    "Kemper Corporation"
+   ],
+   "name_matches": true
+  },
+  "KMT": {
+   "yfinance": "Kennametal Inc.",
+   "index_names": [
+    "Kennametal"
+   ],
+   "name_matches": true
+  },
+  "KN": {
+   "yfinance": "Knowles Corporation",
+   "index_names": [
+    "Knowles Corporation"
+   ],
+   "name_matches": true
+  },
+  "KNF": {
+   "yfinance": "Knife River Corporation",
+   "index_names": [
+    "Knife River Corporation"
+   ],
+   "name_matches": true
+  },
+  "KNSL": {
+   "yfinance": "Kinsale Capital Group, Inc.",
+   "index_names": [
+    "Kinsale Capital Group"
+   ],
+   "name_matches": true
+  },
+  "KNX": {
+   "yfinance": "Knight-Swift Transportation Holdings Inc.",
+   "index_names": [
+    "Knight Transportation",
+    "Knight-Swift"
+   ],
+   "name_matches": true
+  },
+  "KRC": {
+   "yfinance": "Kilroy Realty Corporation",
+   "index_names": [
+    "Kilroy Realty",
+    "Kilroy Realty Corp"
+   ],
+   "name_matches": true
+  },
+  "KRG": {
+   "yfinance": "Kite Realty Group Trust",
+   "index_names": [
+    "Kite Realty Group Trust"
+   ],
+   "name_matches": true
+  },
+  "LAD": {
+   "yfinance": "Lithia Motors, Inc.",
+   "index_names": [
+    "Lithia Motors"
+   ],
+   "name_matches": true
+  },
+  "LAMR": {
+   "yfinance": "Lamar Advertising Company",
+   "index_names": [
+    "Lamar Advertising Company"
+   ],
+   "name_matches": true
+  },
+  "LEA": {
+   "yfinance": "Lear Corporation",
+   "index_names": [
+    "Lear",
+    "Lear Corp"
+   ],
+   "name_matches": true
+  },
+  "LECO": {
+   "yfinance": "Lincoln Electric Holdings, Inc.",
+   "index_names": [
+    "Lincoln Electric"
+   ],
+   "name_matches": true
+  },
+  "LFUS": {
+   "yfinance": "Littelfuse, Inc.",
+   "index_names": [
+    "Littelfuse"
+   ],
+   "name_matches": true
+  },
+  "LGND": {
+   "yfinance": "Ligand Pharmaceuticals Incorporated",
+   "index_names": [
+    "Ligand Pharmaceuticals"
+   ],
+   "name_matches": true
+  },
+  "LIVN": {
+   "member_from": "2015-01-01",
+   "prices_from": "2015-10-19",
+   "first_in_spell": "2015-10-19",
+   "gap_sessions": 0,
+   "yfinance": "LivaNova PLC",
+   "index_names": [
+    "LivaNova"
+   ],
+   "name_matches": true
+  },
+  "LNTH": {
+   "yfinance": "Lantheus Holdings, Inc.",
+   "index_names": [
+    "Lantheus Holdings"
+   ],
+   "name_matches": true
+  },
+  "LOPE": {
+   "yfinance": "Grand Canyon Education, Inc.",
+   "index_names": [
+    "Grand Canyon Education"
+   ],
+   "name_matches": true
+  },
+  "LPX": {
+   "yfinance": "Louisiana-Pacific Corporation",
+   "index_names": [
+    "Louisiana-Pacific"
+   ],
+   "name_matches": true
+  },
+  "LSCC": {
+   "yfinance": "Lattice Semiconductor Corporation",
+   "index_names": [
+    "Lattice Semiconductor"
+   ],
+   "name_matches": true
+  },
+  "LSTR": {
+   "yfinance": "Landstar System, Inc.",
+   "index_names": [
+    "Landstar System"
+   ],
+   "name_matches": true
+  },
+  "LTM": {
+   "yfinance": "LATAM Airlines Group S.A.",
+   "index_names": [
+    "Life Time Fitness Inc."
+   ],
+   "name_matches": false
+  },
+  "MAN": {
+   "yfinance": "ManpowerGroup Inc.",
+   "index_names": [
+    "ManpowerGroup"
+   ],
+   "name_matches": true
+  },
+  "MANH": {
+   "yfinance": "Manhattan Associates, Inc.",
+   "index_names": [
+    "Manhattan Associates",
+    "Manhattan Associates Inc."
+   ],
+   "name_matches": true
+  },
+  "MCY": {
+   "yfinance": "Mercury General Corporation",
+   "index_names": [
+    "Mercury General"
+   ],
+   "name_matches": true
+  },
+  "MD": {
+   "yfinance": "Pediatrix Medical Group, Inc.",
+   "index_names": [
+    "Mednax"
+   ],
+   "name_matches": false
+  },
+  "MDRX": {
+   "yfinance": "Veradigm Inc.",
+   "index_names": [
+    "Allscripts Healthcare Solutions"
+   ],
+   "name_matches": false
+  },
+  "MDU": {
+   "yfinance": "MDU Resources Group, Inc.",
+   "index_names": [
+    "MDU Resources"
+   ],
+   "name_matches": true
+  },
+  "MEDP": {
+   "yfinance": "Medpace Holdings, Inc.",
+   "index_names": [
+    "Medpace"
+   ],
+   "name_matches": true
+  },
+  "MIDD": {
+   "yfinance": "The Middleby Corporation",
+   "index_names": [
+    "Middleby",
+    "Middleby Corporation"
+   ],
+   "name_matches": true
+  },
+  "MKSI": {
+   "yfinance": "MKS Inc.",
+   "index_names": [
+    "MKS Inc.[18]",
+    "MKS Instruments"
+   ],
+   "name_matches": true
+  },
+  "MLI": {
+   "yfinance": "Mueller Industries, Inc.",
+   "index_names": [
+    "Mueller Industries"
+   ],
+   "name_matches": true
+  },
+  "MLKN": {
+   "yfinance": "MillerKnoll, Inc.",
+   "index_names": [
+    "MillerKnoll"
+   ],
+   "name_matches": true
+  },
+  "MMS": {
+   "yfinance": "Maximus, Inc.",
+   "index_names": [
+    "Maximus Inc."
+   ],
+   "name_matches": true
+  },
+  "MORN": {
+   "yfinance": "Morningstar, Inc.",
+   "index_names": [
+    "Morningstar, Inc."
+   ],
+   "name_matches": true
+  },
+  "MP": {
+   "yfinance": "MP Materials Corp.",
+   "index_names": [
+    "MP Materials"
+   ],
+   "name_matches": true
+  },
+  "MRCY": {
+   "yfinance": "Mercury Systems, Inc.",
+   "index_names": [
+    "Mercury Systems"
+   ],
+   "name_matches": true
+  },
+  "MSA": {
+   "yfinance": "MSA Safety Incorporated",
+   "index_names": [
+    "MSA Safety"
+   ],
+   "name_matches": true
+  },
+  "MSM": {
+   "yfinance": "MSC Industrial Direct Co., Inc.",
+   "index_names": [
+    "MSC Industrial Direct"
+   ],
+   "name_matches": true
+  },
+  "MTDR": {
+   "yfinance": "Matador Resources Company",
+   "index_names": [
+    "Matador Resources"
+   ],
+   "name_matches": true
+  },
+  "MTG": {
+   "yfinance": "MGIC Investment Corporation",
+   "index_names": [
+    "MGIC Investment Corporation"
+   ],
+   "name_matches": true
+  },
+  "MTN": {
+   "yfinance": "Vail Resorts, Inc.",
+   "index_names": [
+    "Vail Resorts"
+   ],
+   "name_matches": true
+  },
+  "MTSI": {
+   "yfinance": "MACOM Technology Solutions Holdings, Inc.",
+   "index_names": [
+    "MACOM Technology Solutions"
+   ],
+   "name_matches": true
+  },
+  "MTX": {
+   "yfinance": "Minerals Technologies Inc.",
+   "index_names": [
+    "Minerals Technologies"
+   ],
+   "name_matches": true
+  },
+  "MTZ": {
+   "yfinance": "MasTec, Inc.",
+   "index_names": [
+    "MasTec"
+   ],
+   "name_matches": true
+  },
+  "MUSA": {
+   "yfinance": "Murphy USA Inc.",
+   "index_names": [
+    "Murphy USA"
+   ],
+   "name_matches": true
+  },
+  "MZTI": {
+   "yfinance": "The Marzetti Company",
+   "index_names": [
+    "The Marzetti Company"
+   ],
+   "name_matches": true
+  },
+  "NBIX": {
+   "yfinance": "Neurocrine Biosciences, Inc.",
+   "index_names": [
+    "Neurocrine Biosciences"
+   ],
+   "name_matches": true
+  },
+  "NEOG": {
+   "yfinance": "Neogen Corporation",
+   "index_names": [
+    "Neogen"
+   ],
+   "name_matches": true
+  },
+  "NEU": {
+   "yfinance": "NewMarket Corporation",
+   "index_names": [
+    "NewMarket Corporation"
+   ],
+   "name_matches": true
+  },
+  "NFG": {
+   "yfinance": "National Fuel Gas Company",
+   "index_names": [
+    "National Fuel Gas"
+   ],
+   "name_matches": true
+  },
+  "NGVT": {
+   "yfinance": "Ingevity Corporation",
+   "index_names": [
+    "Ingevity",
+    "Ingevity Corp."
+   ],
+   "name_matches": true
+  },
+  "NJR": {
+   "yfinance": "New Jersey Resources Corporation",
+   "index_names": [
+    "New Jersey Resources"
+   ],
+   "name_matches": true
+  },
+  "NLY": {
+   "yfinance": "Annaly Capital Management, Inc.",
+   "index_names": [
+    "Annaly Capital Management"
+   ],
+   "name_matches": true
+  },
+  "NNN": {
+   "yfinance": "NNN REIT, Inc.",
+   "index_names": [
+    "NNN Reit"
+   ],
+   "name_matches": true
+  },
+  "NOVT": {
+   "yfinance": "Novanta Inc.",
+   "index_names": [
+    "Novanta"
+   ],
+   "name_matches": true
+  },
+  "NSP": {
+   "yfinance": "Insperity, Inc.",
+   "index_names": [
+    "Insperity"
+   ],
+   "name_matches": true
+  },
+  "NTCT": {
+   "yfinance": "NetScout Systems, Inc.",
+   "index_names": [
+    "NetScout Systems"
+   ],
+   "name_matches": true
+  },
+  "NUS": {
+   "yfinance": "Nu Skin Enterprises, Inc.",
+   "index_names": [
+    "Nu Skin",
+    "Nu Skin Enterprises"
+   ],
+   "name_matches": true
+  },
+  "NVST": {
+   "yfinance": "Envista Holdings Corporation",
+   "index_names": [
+    "Envista Holdings"
+   ],
+   "name_matches": true
+  },
+  "NVT": {
+   "yfinance": "nVent Electric plc",
+   "index_names": [
+    "nVent Electric",
+    "nVent Electric plc"
+   ],
+   "name_matches": true
+  },
+  "NXST": {
+   "yfinance": "Nexstar Media Group, Inc.",
+   "index_names": [
+    "Nexstar Media Group"
+   ],
+   "name_matches": true
+  },
+  "NXT": {
+   "yfinance": "Nextpower Inc.",
+   "index_names": [
+    "Nextpower",
+    "Nextracker"
+   ],
+   "name_matches": true
+  },
+  "OC": {
+   "yfinance": "Owens Corning",
+   "index_names": [
+    "Owens Corning"
+   ],
+   "name_matches": true
+  },
+  "OGE": {
+   "yfinance": "OGE Energy Corp.",
+   "index_names": [
+    "OGE Energy"
+   ],
+   "name_matches": true
+  },
+  "OGS": {
+   "yfinance": "ONE Gas, Inc.",
+   "index_names": [
+    "ONE Gas",
+    "One Gas"
+   ],
+   "name_matches": true
+  },
+  "OHI": {
+   "yfinance": "Omega Healthcare Investors, Inc.",
+   "index_names": [
+    "Omega Healthcare Investors"
+   ],
+   "name_matches": true
+  },
+  "OII": {
+   "yfinance": "Oceaneering International, Inc.",
+   "index_names": [
+    "Oceaneering International"
+   ],
+   "name_matches": true
+  },
+  "OIS": {
+   "yfinance": "Oil States International, Inc.",
+   "index_names": [
+    "Oil States International"
+   ],
+   "name_matches": true
+  },
+  "OKTA": {
+   "yfinance": "Okta, Inc.",
+   "index_names": [
+    "Okta, Inc."
+   ],
+   "name_matches": true
+  },
+  "OLED": {
+   "yfinance": "Universal Display Corporation",
+   "index_names": [
+    "Universal Display"
+   ],
+   "name_matches": true
+  },
+  "OLLI": {
+   "yfinance": "Ollie's Bargain Outlet Holdings, Inc.",
+   "index_names": [
+    "Ollie's Bargain Outlet"
+   ],
+   "name_matches": true
+  },
+  "OLN": {
+   "yfinance": "Olin Corporation",
+   "index_names": [
+    "Olin Corporation"
+   ],
+   "name_matches": true
+  },
+  "OMCL": {
+   "yfinance": "Omnicell, Inc.",
+   "index_names": [
+    "Omnicell"
+   ],
+   "name_matches": true
+  },
+  "ONB": {
+   "yfinance": "Old National Bancorp",
+   "index_names": [
+    "Old National",
+    "Old National Bank"
+   ],
+   "name_matches": true
+  },
+  "ONTO": {
+   "yfinance": "Onto Innovation Inc.",
+   "index_names": [
+    "Onto Innovation"
+   ],
+   "name_matches": true
+  },
+  "OPCH": {
+   "yfinance": "Option Care Health, Inc.",
+   "index_names": [
+    "Option Care Health"
+   ],
+   "name_matches": true
+  },
+  "ORA": {
+   "yfinance": "Ormat Technologies, Inc.",
+   "index_names": [
+    "Ormat Technologies"
+   ],
+   "name_matches": true
+  },
+  "ORI": {
+   "yfinance": "Old Republic International Corporation",
+   "index_names": [
+    "Old Republic International"
+   ],
+   "name_matches": true
+  },
+  "OSK": {
+   "yfinance": "Oshkosh Corporation",
+   "index_names": [
+    "Oshkosh"
+   ],
+   "name_matches": true
+  },
+  "OVV": {
+   "yfinance": "Ovintiv Inc.",
+   "index_names": [
+    "Ovintiv"
+   ],
+   "name_matches": true
+  },
+  "OZK": {
+   "yfinance": "Bank OZK",
+   "index_names": [
+    "Bank OZK"
+   ],
+   "name_matches": true
+  },
+  "P": {
+   "yfinance": "Everpure, Inc.",
+   "index_names": [
+    "Everpure"
+   ],
+   "name_matches": true
+  },
+  "PAG": {
+   "yfinance": "Penske Automotive Group, Inc.",
+   "index_names": [
+    "Penske Automotive",
+    "Penske Automotive Group"
+   ],
+   "name_matches": true
+  },
+  "PAY": {
+   "yfinance": "Paymentus Holdings, Inc.",
+   "index_names": [
+    "VeriFone"
+   ],
+   "name_matches": false
+  },
+  "PB": {
+   "yfinance": "Prosperity Bancshares, Inc.",
+   "index_names": [
+    "Prosperity Bancshares"
+   ],
+   "name_matches": true
+  },
+  "PBF": {
+   "yfinance": "PBF Energy Inc.",
+   "index_names": [
+    "PBF Energy"
+   ],
+   "name_matches": true
+  },
+  "PBH": {
+   "yfinance": "Prestige Consumer Healthcare Inc.",
+   "index_names": [
+    "Prestige Brands"
+   ],
+   "name_matches": true
+  },
+  "PCTY": {
+   "yfinance": "Paylocity Holding Corporation",
+   "index_names": [
+    "Paylocity",
+    "Paylocity Holding"
+   ],
+   "name_matches": true
+  },
+  "PEB": {
+   "yfinance": "Pebblebrook Hotel Trust",
+   "index_names": [
+    "Pebblebrook Hotel Trust"
+   ],
+   "name_matches": true
+  },
+  "PEGA": {
+   "yfinance": "Pegasystems Inc.",
+   "index_names": [
+    "Pegasystems"
+   ],
+   "name_matches": true
+  },
+  "PEN": {
+   "yfinance": "Penumbra, Inc.",
+   "index_names": [
+    "Penumbra, Inc."
+   ],
+   "name_matches": true
+  },
+  "PFGC": {
+   "yfinance": "Performance Food Group Company",
+   "index_names": [
+    "Performance Food Group"
+   ],
+   "name_matches": true
+  },
+  "PGNY": {
+   "yfinance": "Progyny, Inc.",
+   "index_names": [
+    "Progyny",
+    "Progyny Inc."
+   ],
+   "name_matches": true
+  },
+  "PII": {
+   "yfinance": "Polaris Inc.",
+   "index_names": [
+    "Polaris"
+   ],
+   "name_matches": true
+  },
+  "PK": {
+   "yfinance": "Park Hotels & Resorts Inc.",
+   "index_names": [
+    "Park Hotels & Resorts"
+   ],
+   "name_matches": true
+  },
+  "PLNT": {
+   "yfinance": "Planet Fitness, Inc.",
+   "index_names": [
+    "Planet Fitness"
+   ],
+   "name_matches": true
+  },
+  "PNFP": {
+   "yfinance": "Pinnacle Financial Partners, Inc.",
+   "index_names": [
+    "Pinnacle Financial Partners"
+   ],
+   "name_matches": true
+  },
+  "POR": {
+   "yfinance": "Portland General Electric Company",
+   "index_names": [
+    "Portland General Electric"
+   ],
+   "name_matches": true
+  },
+  "POST": {
+   "yfinance": "Post Holdings, Inc.",
+   "index_names": [
+    "Post Holdings"
+   ],
+   "name_matches": true
+  },
+  "POWI": {
+   "yfinance": "Power Integrations, Inc.",
+   "index_names": [
+    "Power Integrations"
+   ],
+   "name_matches": true
+  },
+  "PPC": {
+   "yfinance": "Pilgrim's Pride Corporation",
+   "index_names": [
+    "Pilgrim's Pride"
+   ],
+   "name_matches": true
+  },
+  "PR": {
+   "yfinance": "Permian Resources Corporation",
+   "index_names": [
+    "Permian Resources"
+   ],
+   "name_matches": true
+  },
+  "PRG": {
+   "yfinance": "PROG Holdings, Inc.",
+   "index_names": [
+    "PROG Holdings"
+   ],
+   "name_matches": true
+  },
+  "PRI": {
+   "yfinance": "Primerica, Inc.",
+   "index_names": [
+    "Primerica"
+   ],
+   "name_matches": true
+  },
+  "PSN": {
+   "yfinance": "Parsons Corporation",
+   "index_names": [
+    "Parsons Corporation"
+   ],
+   "name_matches": true
+  },
+  "PTEN": {
+   "yfinance": "Patterson-UTI Energy, Inc.",
+   "index_names": [
+    "Patterson-UTI Energy"
+   ],
+   "name_matches": true
+  },
+  "PZZA": {
+   "yfinance": "Papa John's International, Inc.",
+   "index_names": [
+    "Papa John's",
+    "Papa John's Intl"
+   ],
+   "name_matches": true
+  },
+  "QDEL": {
+   "yfinance": "QuidelOrtho Corporation",
+   "index_names": [
+    "Quidel Corp",
+    "QuidelOrtho"
+   ],
+   "name_matches": true
+  },
+  "QLYS": {
+   "yfinance": "Qualys, Inc.",
+   "index_names": [
+    "Qualys",
+    "Qualys Inc"
+   ],
+   "name_matches": true
+  },
+  "RBA": {
+   "yfinance": "RB Global, Inc.",
+   "index_names": [
+    "RB Global"
+   ],
+   "name_matches": true
+  },
+  "RBC": {
+   "yfinance": "RBC Bearings Incorporated",
+   "index_names": [
+    "RBC Bearings"
+   ],
+   "name_matches": true
+  },
+  "REXR": {
+   "yfinance": "Rexford Industrial Realty, Inc.",
+   "index_names": [
+    "Rexford Industrial Realty"
+   ],
+   "name_matches": true
+  },
+  "REZI": {
+   "member_from": "2015-01-01",
+   "prices_from": "2018-10-29",
+   "first_in_spell": "2018-10-29",
+   "gap_sessions": 0,
+   "yfinance": "Resideo Technologies, Inc.",
+   "index_names": [
+    "Resideo Technologies"
+   ],
+   "name_matches": true
+  },
+  "RGA": {
+   "yfinance": "Reinsurance Group of America, Incorporated",
+   "index_names": [
+    "Reinsurance Group of America"
+   ],
+   "name_matches": true
+  },
+  "RGEN": {
+   "yfinance": "Repligen Corporation",
+   "index_names": [
+    "Repligen"
+   ],
+   "name_matches": true
+  },
+  "RGLD": {
+   "yfinance": "Royal Gold, Inc.",
+   "index_names": [
+    "Royal Gold"
+   ],
+   "name_matches": true
+  },
+  "RH": {
+   "yfinance": "RH",
+   "index_names": [
+    "RH",
+    "Restoration Hardware"
+   ],
+   "name_matches": true
+  },
+  "RLI": {
+   "yfinance": "RLI Corp.",
+   "index_names": [
+    "RLI Corp."
+   ],
+   "name_matches": true
+  },
+  "RMBS": {
+   "yfinance": "Rambus Inc.",
+   "index_names": [
+    "Rambus"
+   ],
+   "name_matches": true
+  },
+  "RNR": {
+   "yfinance": "RenaissanceRe Holdings Ltd.",
+   "index_names": [
+    "RenaissanceRe",
+    "RenaissanceRe Holdings"
+   ],
+   "name_matches": true
+  },
+  "ROIV": {
+   "yfinance": "Roivant Sciences Ltd.",
+   "index_names": [
+    "Roivant Sciences"
+   ],
+   "name_matches": true
+  },
+  "RPM": {
+   "yfinance": "RPM International Inc.",
+   "index_names": [
+    "RPM International"
+   ],
+   "name_matches": true
+  },
+  "RRX": {
+   "yfinance": "Regal Rexnord Corporation",
+   "index_names": [
+    "Regal Rexnord"
+   ],
+   "name_matches": true
+  },
+  "RS": {
+   "yfinance": "Reliance, Inc.",
+   "index_names": [
+    "Reliance, Inc."
+   ],
+   "name_matches": true
+  },
+  "RUN": {
+   "yfinance": "Sunrun Inc.",
+   "index_names": [
+    "Sunrun"
+   ],
+   "name_matches": true
+  },
+  "RXO": {
+   "yfinance": "RXO, Inc.",
+   "index_names": [
+    "RXO"
+   ],
+   "name_matches": true
+  },
+  "RYAN": {
+   "yfinance": "Ryan Specialty Holdings, Inc.",
+   "index_names": [
+    "Ryan Specialty"
+   ],
+   "name_matches": true
+  },
+  "RYN": {
+   "yfinance": "Rayonier Inc.",
+   "index_names": [
+    "Rayonier"
+   ],
+   "name_matches": true
+  },
+  "SABR": {
+   "yfinance": "Sabre Corporation",
+   "index_names": [
+    "Sabre",
+    "Sabre Corp"
+   ],
+   "name_matches": true
+  },
+  "SAIA": {
+   "yfinance": "Saia, Inc.",
+   "index_names": [
+    "Saia"
+   ],
+   "name_matches": true
+  },
+  "SAIC": {
+   "yfinance": "Science Applications International Corporation",
+   "index_names": [
+    "Science Applications International",
+    "Science Applications Intl Corp"
+   ],
+   "name_matches": true
+  },
+  "SAIL": {
+   "yfinance": "SailPoint, Inc.",
+   "index_names": [
+    "SailPoint Technologies"
+   ],
+   "name_matches": true
+  },
+  "SAM": {
+   "yfinance": "The Boston Beer Company, Inc.",
+   "index_names": [
+    "Boston Beer Company"
+   ],
+   "name_matches": true
+  },
+  "SBH": {
+   "yfinance": "Sally Beauty Holdings, Inc.",
+   "index_names": [
+    "Sally Beauty",
+    "Sally Beauty Holdings"
+   ],
+   "name_matches": true
+  },
+  "SBRA": {
+   "yfinance": "Sabra Health Care REIT, Inc.",
+   "index_names": [
+    "Sabra Health Care REIT"
+   ],
+   "name_matches": true
+  },
+  "SCI": {
+   "yfinance": "Service Corporation International",
+   "index_names": [
+    "Service Corp Intl"
+   ],
+   "name_matches": true
+  },
+  "SCOR": {
+   "yfinance": "comScore, Inc.",
+   "index_names": [
+    "comScore"
+   ],
+   "name_matches": true
+  },
+  "SEIC": {
+   "yfinance": "SEI Investments Company",
+   "index_names": [
+    "SEI Investments Company"
+   ],
+   "name_matches": true
+  },
+  "SF": {
+   "yfinance": "Stifel Financial Corp.",
+   "index_names": [
+    "Stifel"
+   ],
+   "name_matches": true
+  },
+  "SFM": {
+   "yfinance": "Sprouts Farmers Market, Inc.",
+   "index_names": [
+    "Sprouts Farmers Market"
+   ],
+   "name_matches": true
+  },
+  "SGI": {
+   "yfinance": "Somnigroup International Inc.",
+   "index_names": [
+    "Somnigroup International"
+   ],
+   "name_matches": true
+  },
+  "SHC": {
+   "yfinance": "Sotera Health Company",
+   "index_names": [
+    "Sotera Health"
+   ],
+   "name_matches": true
+  },
+  "SIGI": {
+   "yfinance": "Selective Insurance Group, Inc.",
+   "index_names": [
+    "Selective Insurance Group",
+    "Selective Insurance Group Inc."
+   ],
+   "name_matches": true
+  },
+  "SIRI": {
+   "yfinance": "Sirius XM Holdings Inc.",
+   "index_names": [
+    "SiriusXM"
+   ],
+   "name_matches": true
+  },
+  "SITM": {
+   "yfinance": "SiTime Corporation",
+   "index_names": [
+    "SiTime"
+   ],
+   "name_matches": true
+  },
+  "SKT": {
+   "yfinance": "Tanger Inc.",
+   "index_names": [
+    "Tanger Factory Outlet Centers"
+   ],
+   "name_matches": true
+  },
+  "SLAB": {
+   "yfinance": "Silicon Laboratories Inc.",
+   "index_names": [
+    "Silicon Labs"
+   ],
+   "name_matches": true
+  },
+  "SLGN": {
+   "yfinance": "Silgan Holdings Inc.",
+   "index_names": [
+    "Silgan Holdings"
+   ],
+   "name_matches": true
+  },
+  "SM": {
+   "yfinance": "SM Energy Company",
+   "index_names": [
+    "SM Energy"
+   ],
+   "name_matches": true
+  },
+  "SMG": {
+   "yfinance": "The Scotts Miracle-Gro Company",
+   "index_names": [
+    "Scotts Miracle-Gro Company"
+   ],
+   "name_matches": true
+  },
+  "SMTC": {
+   "yfinance": "Semtech Corporation",
+   "index_names": [
+    "Semtech"
+   ],
+   "name_matches": true
+  },
+  "SNX": {
+   "yfinance": "TD SYNNEX Corporation",
+   "index_names": [
+    "Synnex",
+    "TD Synnex"
+   ],
+   "name_matches": true
+  },
+  "SON": {
+   "yfinance": "Sonoco Products Company",
+   "index_names": [
+    "Sonoco"
+   ],
+   "name_matches": true
+  },
+  "SPWR": {
+   "member_from": "2021-10-05",
+   "prices_from": "2023-01-03",
+   "first_in_spell": "2023-01-03",
+   "gap_sessions": 0,
+   "yfinance": "SunPower Inc.",
+   "index_names": [
+    "SunPower"
+   ],
+   "name_matches": true
+  },
+  "SR": {
+   "yfinance": "Spire Inc.",
+   "index_names": [
+    "Spire"
+   ],
+   "name_matches": true
+  },
+  "SRPT": {
+   "yfinance": "Sarepta Therapeutics, Inc.",
+   "index_names": [
+    "Sarepta Therapeutics"
+   ],
+   "name_matches": true
+  },
+  "SSB": {
+   "yfinance": "SouthState Bank Corporation",
+   "index_names": [
+    "South State Bank"
+   ],
+   "name_matches": true
+  },
+  "SSD": {
+   "yfinance": "Simpson Manufacturing Co., Inc.",
+   "index_names": [
+    "Simpson Manufacturing"
+   ],
+   "name_matches": true
+  },
+  "ST": {
+   "yfinance": "Sensata Technologies Holding plc",
+   "index_names": [
+    "Sensata Technologies"
+   ],
+   "name_matches": true
+  },
+  "STAA": {
+   "yfinance": "STAAR Surgical Company",
+   "index_names": [
+    "STAAR Surgical"
+   ],
+   "name_matches": true
+  },
+  "STAG": {
+   "yfinance": "STAG Industrial, Inc.",
+   "index_names": [
+    "STAG Industrial"
+   ],
+   "name_matches": true
+  },
+  "STRA": {
+   "yfinance": "Strategic Education, Inc.",
+   "index_names": [
+    "Strategic Education",
+    "Strategic Education, Inc.",
+    "Strayer Education"
+   ],
+   "name_matches": true
+  },
+  "STWD": {
+   "yfinance": "Starwood Property Trust, Inc.",
+   "index_names": [
+    "Starwood Property Trust"
+   ],
+   "name_matches": true
+  },
+  "SUNE": {
+   "yfinance": "SUNation Energy Inc.",
+   "index_names": [
+    "SunEdison"
+   ],
+   "name_matches": false
+  },
+  "SVC": {
+   "yfinance": "Service Properties Trust",
+   "index_names": [
+    "Service Properties Trust"
+   ],
+   "name_matches": true
+  },
+  "SWX": {
+   "yfinance": "Southwest Gas Holdings, Inc.",
+   "index_names": [
+    "Southwest Gas",
+    "Southwest Gas Corp"
+   ],
+   "name_matches": true
+  },
+  "SXT": {
+   "yfinance": "Sensient Technologies Corporation",
+   "index_names": [
+    "Sensient Technologies"
+   ],
+   "name_matches": true
+  },
+  "SYNA": {
+   "yfinance": "Synaptics Incorporated",
+   "index_names": [
+    "Synaptics"
+   ],
+   "name_matches": true
+  },
+  "TDS": {
+   "yfinance": "Telephone and Data Systems, Inc.",
+   "index_names": [
+    "Telephone and Data Systems"
+   ],
+   "name_matches": true
+  },
+  "TEX": {
+   "yfinance": "Terex Corporation",
+   "index_names": [
+    "Terex"
+   ],
+   "name_matches": true
+  },
+  "THG": {
+   "yfinance": "The Hanover Insurance Group, Inc.",
+   "index_names": [
+    "Hanover Insurance"
+   ],
+   "name_matches": true
+  },
+  "THO": {
+   "yfinance": "THOR Industries, Inc.",
+   "index_names": [
+    "Thor Industries"
+   ],
+   "name_matches": true
+  },
+  "TIME": {
+   "yfinance": "Clockwise U.S. Core Equity ETF",
+   "index_names": [
+    "Time Inc."
+   ],
+   "name_matches": false
+  },
+  "TKR": {
+   "yfinance": "The Timken Company",
+   "index_names": [
+    "Timken"
+   ],
+   "name_matches": true
+  },
+  "TLN": {
+   "yfinance": "Talen Energy Corporation",
+   "index_names": [
+    "Talen Energy"
+   ],
+   "name_matches": true
+  },
+  "TNDM": {
+   "yfinance": "Tandem Diabetes Care, Inc.",
+   "index_names": [
+    "Tandem Diabetes Care"
+   ],
+   "name_matches": true
+  },
+  "TNL": {
+   "yfinance": "Travel + Leisure Co.",
+   "index_names": [
+    "Travel + Leisure Co."
+   ],
+   "name_matches": true
+  },
+  "TOL": {
+   "yfinance": "Toll Brothers, Inc.",
+   "index_names": [
+    "Toll Brothers"
+   ],
+   "name_matches": true
+  },
+  "TR": {
+   "yfinance": "Tootsie Roll Industries, Inc.",
+   "index_names": [
+    "Tootsie Roll"
+   ],
+   "name_matches": true
+  },
+  "TREE": {
+   "yfinance": "LendingTree, Inc.",
+   "index_names": [
+    "LendingTree"
+   ],
+   "name_matches": true
+  },
+  "TREX": {
+   "yfinance": "Trex Company, Inc.",
+   "index_names": [
+    "Trex",
+    "Trex Company, Inc."
+   ],
+   "name_matches": true
+  },
+  "TRMK": {
+   "yfinance": "Trustmark Corporation",
+   "index_names": [
+    "Trustmark Corporation"
+   ],
+   "name_matches": true
+  },
+  "TRN": {
+   "yfinance": "Trinity Industries, Inc.",
+   "index_names": [
+    "Trinity Industries"
+   ],
+   "name_matches": true
+  },
+  "TTC": {
+   "yfinance": "The Toro Company",
+   "index_names": [
+    "Toro"
+   ],
+   "name_matches": true
+  },
+  "TTEK": {
+   "yfinance": "Tetra Tech, Inc.",
+   "index_names": [
+    "Tetra Tech"
+   ],
+   "name_matches": true
+  },
+  "TW": {
+   "yfinance": "Tradeweb Markets Inc.",
+   "index_names": [
+    "Towers Watson"
+   ],
+   "name_matches": false
+  },
+  "TXCP": {
+   "yfinance": "Texas Capital Bancshares, Inc.",
+   "index_names": [
+    "Texas Capital Bancshares[35]"
+   ],
+   "name_matches": true
+  },
+  "TXNM": {
+   "yfinance": "TXNM Energy, Inc.",
+   "index_names": [
+    "TXNM Energy"
+   ],
+   "name_matches": true
+  },
+  "TXRH": {
+   "yfinance": "Texas Roadhouse, Inc.",
+   "index_names": [
+    "Texas Roadhouse"
+   ],
+   "name_matches": true
+  },
+  "UBSI": {
+   "yfinance": "United Bankshares, Inc.",
+   "index_names": [
+    "United Bankshares"
+   ],
+   "name_matches": true
+  },
+  "UE": {
+   "member_from": "2015-01-01",
+   "prices_from": "2015-01-16",
+   "first_in_spell": "2015-01-16",
+   "gap_sessions": 0,
+   "yfinance": "Urban Edge Properties",
+   "index_names": [
+    "Urban Edge Properties"
+   ],
+   "name_matches": true
+  },
+  "UFPI": {
+   "yfinance": "UFP Industries, Inc.",
+   "index_names": [
+    "UFP Industries"
+   ],
+   "name_matches": true
+  },
+  "UGI": {
+   "yfinance": "UGI Corporation",
+   "index_names": [
+    "UGI Corp"
+   ],
+   "name_matches": true
+  },
+  "UMBF": {
+   "yfinance": "UMB Financial Corporation",
+   "index_names": [
+    "UMB Financial",
+    "UMB Financial Corp."
+   ],
+   "name_matches": true
+  },
+  "UNFI": {
+   "yfinance": "United Natural Foods, Inc.",
+   "index_names": [
+    "United Natural Foods"
+   ],
+   "name_matches": true
+  },
+  "UNIT": {
+   "member_from": "2015-01-01",
+   "prices_from": "2015-04-20",
+   "first_in_spell": "2015-04-20",
+   "gap_sessions": 0,
+   "yfinance": "Uniti Group Inc.",
+   "index_names": [
+    "Uniti Group"
+   ],
+   "name_matches": true
+  },
+  "USFD": {
+   "yfinance": "US Foods Holding Corp.",
+   "index_names": [
+    "US Foods"
+   ],
+   "name_matches": true
+  },
+  "UTHR": {
+   "yfinance": "United Therapeutics Corporation",
+   "index_names": [
+    "United Therapeutics"
+   ],
+   "name_matches": true
+  },
+  "VAC": {
+   "yfinance": "Marriott Vacations Worldwide Corporation",
+   "index_names": [
+    "Marriott Vacations Worldwide"
+   ],
+   "name_matches": true
+  },
+  "VC": {
+   "yfinance": "Visteon Corporation",
+   "index_names": [
+    "Visteon"
+   ],
+   "name_matches": true
+  },
+  "VICR": {
+   "yfinance": "Vicor Corporation",
+   "index_names": [
+    "Vicor",
+    "Vicor Corporation"
+   ],
+   "name_matches": true
+  },
+  "VLY": {
+   "yfinance": "Valley National Bancorp",
+   "index_names": [
+    "Valley Bank"
+   ],
+   "name_matches": true
+  },
+  "VMI": {
+   "yfinance": "Valmont Industries, Inc.",
+   "index_names": [
+    "Valmont Industries"
+   ],
+   "name_matches": true
+  },
+  "VNOM": {
+   "yfinance": "Viper Energy, Inc.",
+   "index_names": [
+    "Viper Energy"
+   ],
+   "name_matches": true
+  },
+  "VOYA": {
+   "yfinance": "Voya Financial, Inc.",
+   "index_names": [
+    "Voya Financial"
+   ],
+   "name_matches": true
+  },
+  "VSAT": {
+   "yfinance": "Viasat, Inc.",
+   "index_names": [
+    "ViaSat",
+    "Viasat"
+   ],
+   "name_matches": true
+  },
+  "VSH": {
+   "yfinance": "Vishay Intertechnology, Inc.",
+   "index_names": [
+    "Vishay Intertechnology"
+   ],
+   "name_matches": true
+  },
+  "VSTS": {
+   "yfinance": "Vestis Corporation",
+   "index_names": [
+    "Vestis"
+   ],
+   "name_matches": true
+  },
+  "VVV": {
+   "yfinance": "Valvoline Inc.",
+   "index_names": [
+    "Valvoline",
+    "Valvoline Inc"
+   ],
+   "name_matches": true
+  },
+  "VYX": {
+   "yfinance": "NCR Voyix Corporation",
+   "index_names": [
+    "NCR Voyix"
+   ],
+   "name_matches": true
+  },
+  "WAFD": {
+   "yfinance": "WaFd, Inc.",
+   "index_names": [
+    "WaFd, Inc."
+   ],
+   "name_matches": true
+  },
+  "WAL": {
+   "yfinance": "Western Alliance Bancorporation",
+   "index_names": [
+    "Western Alliance Bancorporation"
+   ],
+   "name_matches": true
+  },
+  "WCC": {
+   "yfinance": "WESCO International, Inc.",
+   "index_names": [
+    "WESCO International"
+   ],
+   "name_matches": true
+  },
+  "WCN": {
+   "yfinance": "Waste Connections, Inc.",
+   "index_names": [
+    "Waste Connections"
+   ],
+   "name_matches": true
+  },
+  "WEN": {
+   "yfinance": "The Wendy's Company",
+   "index_names": [
+    "Wendy's"
+   ],
+   "name_matches": true
+  },
+  "WERN": {
+   "yfinance": "Werner Enterprises, Inc.",
+   "index_names": [
+    "Werner Enterprises"
+   ],
+   "name_matches": true
+  },
+  "WEX": {
+   "yfinance": "WEX Inc.",
+   "index_names": [
+    "WEX Inc."
+   ],
+   "name_matches": true
+  },
+  "WFRD": {
+   "yfinance": "Weatherford International Corp",
+   "index_names": [
+    "Weatherford International"
+   ],
+   "name_matches": true
+  },
+  "WH": {
+   "member_from": "2015-01-01",
+   "prices_from": "2018-05-21",
+   "first_in_spell": "2018-05-21",
+   "gap_sessions": 0,
+   "yfinance": "Wyndham Hotels & Resorts, Inc.",
+   "index_names": [
+    "Wyndham Hotels & Resorts"
+   ],
+   "name_matches": true
+  },
+  "WING": {
+   "yfinance": "Wingstop Inc.",
+   "index_names": [
+    "Wingstop"
+   ],
+   "name_matches": true
+  },
+  "WLK": {
+   "yfinance": "Westlake Corporation",
+   "index_names": [
+    "Westlake",
+    "Westlake Corporation"
+   ],
+   "name_matches": true
+  },
+  "WLY": {
+   "yfinance": "John Wiley & Sons, Inc.",
+   "index_names": [
+    "John Wiley & Sons"
+   ],
+   "name_matches": true
+  },
+  "WMG": {
+   "yfinance": "Warner Music Group Corp.",
+   "index_names": [
+    "Warner Music Group"
+   ],
+   "name_matches": true
+  },
+  "WMS": {
+   "yfinance": "Advanced Drainage Systems, Inc.",
+   "index_names": [
+    "Advanced Drainage Systems"
+   ],
+   "name_matches": true
+  },
+  "WOOF": {
+   "yfinance": "Petco Health and Wellness Company, Inc.",
+   "index_names": [
+    "VCA Inc."
+   ],
+   "name_matches": false
+  },
+  "WOR": {
+   "yfinance": "Worthington Enterprises, Inc.",
+   "index_names": [
+    "Worthington Industries"
+   ],
+   "name_matches": true
+  },
+  "WPC": {
+   "yfinance": "W. P. Carey Inc.",
+   "index_names": [
+    "W. P. Carey"
+   ],
+   "name_matches": true
+  },
+  "WSO": {
+   "yfinance": "Watsco, Inc.",
+   "index_names": [
+    "Watsco"
+   ],
+   "name_matches": true
+  },
+  "WTFC": {
+   "yfinance": "Wintrust Financial Corporation",
+   "index_names": [
+    "Wintrust Financial"
+   ],
+   "name_matches": true
+  },
+  "WTRG": {
+   "yfinance": "Essential Utilities, Inc.",
+   "index_names": [
+    "Essential Utilities"
+   ],
+   "name_matches": true
+  },
+  "WTS": {
+   "yfinance": "Watts Water Technologies, Inc.",
+   "index_names": [
+    "Watts Water Technologies"
+   ],
+   "name_matches": true
+  },
+  "WW": {
+   "yfinance": "WW International, Inc.",
+   "index_names": [
+    "WW International"
+   ],
+   "name_matches": true
+  },
+  "WWD": {
+   "yfinance": "Woodward, Inc.",
+   "index_names": [
+    "Woodward, Inc."
+   ],
+   "name_matches": true
+  },
+  "XPO": {
+   "yfinance": "XPO, Inc.",
+   "index_names": [
+    "XPO, Inc."
+   ],
+   "name_matches": true
+  },
+  "YELP": {
+   "yfinance": "Yelp Inc.",
+   "index_names": [
+    "Yelp"
+   ],
+   "name_matches": true
+  },
+  "YETI": {
+   "yfinance": "YETI Holdings, Inc.",
+   "index_names": [
+    "Yeti Holdings"
+   ],
+   "name_matches": true
+  },
+  "ZD": {
+   "yfinance": "Ziff Davis, Inc.",
+   "index_names": [
+    "Ziff Davis"
+   ],
+   "name_matches": true
+  }
+ }
+}

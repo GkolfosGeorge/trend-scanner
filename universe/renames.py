@@ -33,6 +33,11 @@ CANDIDATES = [
     ("DV", "ATGE", "Adtalem Global Education", "DeVry"), ("TPX", "SGI", "Somnigroup International", "Tempur"),
     ("WXS", "WEX", "WEX Inc.", "Wright Express"), ("FII", "FHI", "Federated Hermes", "Federated Investors"),
     ("HYH", "AVNS", "Avanos Medical", "Halyard"),
+    ("FB", "META", "Meta Platforms", "Facebook"), ("PCLN", "BKNG", "Booking Holdings", "Priceline"),
+    ("CTRP", "TCOM", "Trip.com Group", "Ctrip"), ("SYMC", "GEN", "Gen Digital", "Symantec"),
+    ("NLOK", "GEN", "Gen Digital", "NortonLifeLock"), ("WLTW", "WTW", "WTW (company)", "Willis Towers Watson"),
+    ("SQ", "XYZ", "Block, Inc.", "Square"), ("ABC", "COR", "Cencora", "AmerisourceBergen"),
+    ("KLT", "EVRG", "Evergy", "Great Plains Energy"),
 ]
 
 

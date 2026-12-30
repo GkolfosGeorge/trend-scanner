@@ -83,3 +83,11 @@ Sharpe(C1) ≥ Sharpe(SPY).
 - **Πώς ελέγχεται:** μόνο με τα εικονικά trades (t02 = S1 + X2) από το `FORWARD_START`. Δεν αλλάζει ποιες
   αγορές κάνει το εικονικό χαρτοφυλάκιο.
 - **Όριο:** καμία απόφαση πριν από 12 μήνες forward.
+
+## 2026-12-30: Universe expansion, data gate
+
+Question: do the unchanged t02 rules work on the S&P 400 and Nasdaq 100 (outside the S&P 500)?
+Result: the data gate failed for both (S&P 400 coverage 80.8%, worst year 65.8%, EWMC unavailable;
+Nasdaq 100 coverage 2016 73.7% < 75%). No backtest was run, so there is no pre-registration of runs.
+Found after the verdict and not applied: LMCA->FWONA, LMCK->FWONK would lift Nasdaq 100 2016 to 77.6%.
+Details: docs/universe/REPORT.md.

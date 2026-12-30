@@ -1,0 +1,12 @@
+{
+ "BMR": "reused ticker: member was BioMed Realty, yfinance gives Beamr Imaging Ltd.",
+ "CNL": "reused ticker: member was Cleco, yfinance gives Collective Mining Ltd.",
+ "CYN": "reused ticker: member was City National, yfinance gives Cyngn Inc.",
+ "LTM": "reused ticker: member was Life Time Fitness, yfinance gives LATAM Airlines Group S.A.",
+ "PAY": "reused ticker: member was VeriFone, yfinance gives Paymentus Holdings, Inc.",
+ "SUNE": "reused ticker: member was SunEdison, yfinance gives SUNation Energy Inc.",
+ "TIME": "reused ticker: member was Time Inc., yfinance gives Clockwise U.S. Core Equity ETF",
+ "TW": "reused ticker: member was Towers Watson, yfinance gives Tradeweb Markets Inc.",
+ "WOOF": "reused ticker: member was VCA, yfinance gives Petco Health and Wellness Company, Inc.",
+ "VIP": "reused ticker: member was VimpelCom, yfinance gives Vulcan Infrastructure and Power Inc."
+}

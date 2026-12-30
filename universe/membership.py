@@ -26,7 +26,23 @@ FROM, END = pd.Timestamp("2015-01-01"), pd.Timestamp(DATA_END)
 
 
 def yf_name(ticker: str) -> str:
-    return str(ticker).strip().replace(".", "-")
+    t = re.sub(r"\s*(\(now.*|\[.*)$", "", str(ticker).strip()).replace(".", "-")
+    return {"UA/UAA": "UAA", "UAA/UA": "UAA"}.get(t, t)
+
+
+# Spells the walk-back gets wrong because a ticker passed to another company. "~old" has no
+# price history under any ticker, so it counts as missing.
+REUSED = [("VAL~old", "2015-01-01", "2017-06-02"),      # Valspar, later Valaris
+          ("COHR~old", "2017-03-20", "2022-07-05"),     # Coherent Inc., ticker passed to II-VI
+          ("CZR~old", "2019-02-04", "2020-07-24")]      # old Caesars; CZR history is Eldorado's
+
+
+def fix_reused(m: pd.DataFrame) -> pd.DataFrame:
+    czr = (m["index"] == "SP400") & (m["ticker"] == "CZR")
+    m.loc[czr, "date_added"] = pd.Timestamp("2018-08-20")         # Eldorado Resorts joined
+    rows = pd.DataFrame([{"index": "SP400", "ticker": t, "date_added": pd.Timestamp(a),
+                          "date_removed": pd.Timestamp(b), "source": "manual_reused_ticker"} for t, a, b in REUSED])
+    return pd.concat([m, rows], ignore_index=True)
 
 
 def company(name) -> str:
@@ -90,7 +106,9 @@ def nasdaq100() -> tuple[pd.DataFrame, dict]:
     folder = RAW / "n100tickers" / "src" / "nasdaq_100_ticker_history"
     rows, open_since, problems = [], {}, []
     for year in range(2015, END.year + 1):
-        doc = yaml.safe_load((folder / f"n100-ticker-changes-{year}.yaml").read_text(encoding="utf-8"))
+        # BaseLoader: every value stays a string (safe_load reads the ticker ON as True)
+        doc = yaml.load((folder / f"n100-ticker-changes-{year}.yaml").read_text(encoding="utf-8"),
+                        Loader=yaml.BaseLoader)
         jan1 = pd.Timestamp(year, 1, 1)
         start = {yf_name(t) for t in doc["tickers_on_Jan_1"]}
         for t in list(open_since):
@@ -166,7 +184,7 @@ def main():
     b, pb = nasdaq100()
     both = pd.concat([a, b], ignore_index=True).rename(columns={"index": "index_name"})
     both, overlap = outside_sp500(both)
-    m = clip(both)
+    m = clip(fix_reused(both))
     m.to_parquet(OUT / "membership_new.parquet")
     checks = {"cut_because_in_sp500": overlap, "sp400_problems": pa, "ndx_problems": pb, "quarters": []}
     for q in pd.date_range("2015-03-31", DATA_END, freq="QE"):
