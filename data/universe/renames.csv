@@ -1,0 +1,27 @@
+old,new,verified,source,evidence
+PSTG,P,True,https://en.wikipedia.org/wiki/Pure_Storage,Everpure
+CHK,EXE,True,https://en.wikipedia.org/wiki/Expand_Energy,Chesapeake Energy
+ELY,MODG,True,https://en.wikipedia.org/wiki/Topgolf_Callaway_Brands,Callaway Golf
+HFC,DINO,True,https://en.wikipedia.org/wiki/HF_Sinclair,HollyFrontier
+BRKS,AZTA,True,https://en.wikipedia.org/wiki/Azenta,Brooks Automation
+ADS,BFH,True,https://en.wikipedia.org/wiki/Bread_Financial,Alliance Data
+IIVI,COHR,True,https://en.wikipedia.org/wiki/Coherent_Corp.,II-VI
+CFX,ENOV,True,https://en.wikipedia.org/wiki/Enovis,Colfax
+ERI,CZR,True,https://en.wikipedia.org/wiki/Caesars_Entertainment_%282020%29,Eldorado Resorts
+WTW,WW,True,https://en.wikipedia.org/wiki/WW_International,Weight Watchers
+APY,CHX,False,https://en.wikipedia.org/wiki/ChampionX,Apergy
+SGMS,LNW,True,https://en.wikipedia.org/wiki/Light_%26_Wonder,Scientific Games
+INCR,SYNH,True,https://en.wikipedia.org/wiki/Syneos_Health,INC Research
+ESV,VAL,True,https://en.wikipedia.org/wiki/Valaris_Limited,Ensco
+JCOM,ZD,True,https://en.wikipedia.org/wiki/Ziff_Davis,j2 Global
+OZRK,OZK,True,https://en.wikipedia.org/wiki/Bank_OZK,Bank of the Ozarks
+CSAL,UNIT,False,https://en.wikipedia.org/wiki/Uniti_Group,Communications Sales
+WYND,TNL,True,https://en.wikipedia.org/wiki/Travel_%2B_Leisure_Co.,Wyndham Destinations
+POL,AVNT,True,https://en.wikipedia.org/wiki/Avient,PolyOne
+JDSU,VIAV,True,https://en.wikipedia.org/wiki/Viavi_Solutions,JDS Uniphase
+SAI,LDOS,True,https://en.wikipedia.org/wiki/Leidos,SAIC
+DV,ATGE,True,https://en.wikipedia.org/wiki/Adtalem_Global_Education,DeVry
+TPX,SGI,True,https://en.wikipedia.org/wiki/Somnigroup_International,Tempur
+WXS,WEX,True,https://en.wikipedia.org/wiki/WEX_Inc.,Wright Express
+FII,FHI,True,https://en.wikipedia.org/wiki/Federated_Hermes,Federated Investors
+HYH,AVNS,False,https://en.wikipedia.org/wiki/Avanos_Medical,Halyard
