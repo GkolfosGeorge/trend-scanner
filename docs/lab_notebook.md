@@ -91,3 +91,13 @@ Result: the data gate failed for both (S&P 400 coverage 80.8%, worst year 65.8%,
 Nasdaq 100 coverage 2016 73.7% < 75%). No backtest was run, so there is no pre-registration of runs.
 Found after the verdict and not applied: LMCA->FWONA, LMCK->FWONK would lift Nasdaq 100 2016 to 77.6%.
 Details: docs/universe/REPORT.md.
+
+## 2026-12-30: forward record of t02 on NEW (written before the first day)
+
+What: paper trading of t02 (S1/X2, unchanged config and engine) on today's S&P 400 and Nasdaq 100 minus
+S&P 500, capital 10,000, beside an equal-weight portfolio of the same stocks from the same day.
+Script `universe/forward_new.py`, records in `logs/forward_new/`.
+
+**Rule: no conclusion of any kind before 12 months of forward record.** Until then the numbers are
+written down and not interpreted: no verdict, no change of rules, no real money, no second variant.
+The data-gate verdict stands: no backtest on NEW.
