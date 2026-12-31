@@ -1,0 +1,28 @@
+{
+ "as_of": "2026-12-30",
+ "status": "recorded",
+ "start": "2026-12-31",
+ "market": {
+  "direction": "DOWN",
+  "participation": "BROAD",
+  "D": 0.0793122807819101,
+  "volatility": 0.2260881875217955,
+  "calm": false
+ },
+ "lists": {
+  "ndx_file_year": 2026,
+  "SP400": 400,
+  "SP500": 503,
+  "NDX": 101
+ },
+ "members_new": 415,
+ "coverage": 1.0,
+ "positions": [],
+ "closed_trades": 0,
+ "next_review_buys": [],
+ "review_is_next_session": false,
+ "equity": 10000.0,
+ "equal_weight": 10000.0,
+ "dead": [],
+ "rows_added": 310384
+}
